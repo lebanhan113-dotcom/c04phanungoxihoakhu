@@ -1,0 +1,3136 @@
+[
+  {
+    "id": "foundation-3",
+    "prompt": "Số oxi hóa của Ca trong Ca(NO₃)₂ là",
+    "options": [
+      "+1.",
+      "+2.",
+      "-1.",
+      "– 2."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 3",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-4",
+    "prompt": "Số oxi hóa của Cl trong HClO₄ là",
+    "options": [
+      "+3.",
+      "+5.",
+      "+6.",
+      "+7."
+    ],
+    "answer": 3,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 4",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-5",
+    "prompt": "Số oxi hóa của H trong hợp chất CaH₂ là",
+    "options": [
+      "+1.",
+      "-1.",
+      "+2.",
+      "-2."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 5",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-6",
+    "prompt": "Số oxi hóa của S trong hợp chất CaSO₃ là",
+    "options": [
+      "– 2.",
+      "+2.",
+      "+4.",
+      "– 4."
+    ],
+    "answer": 2,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 6",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-7",
+    "prompt": "Số oxi hóa của N trong hợp chất HNO₃ là",
+    "options": [
+      "+3.",
+      "+5.",
+      "+4.",
+      "+6."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 7",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-8",
+    "prompt": "Số oxi hóa của N trong Fe(NO₃)₃ là",
+    "options": [
+      "+3.",
+      "+5.",
+      "+4.",
+      "+6."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 8",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-9",
+    "prompt": "Số oxi hóa của S trong NaHSO₄ là",
+    "options": [
+      "+3.",
+      "+5.",
+      "+4.",
+      "+6."
+    ],
+    "answer": 3,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 9",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-10",
+    "prompt": "Số oxi hóa của Cr trong NaCrO₂ là",
+    "options": [
+      "-3.",
+      "+3.",
+      "-5.",
+      "+5."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 10",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-11",
+    "prompt": "Số oxi hóa của N trong KNO₂ là",
+    "options": [
+      "+1.",
+      "+2.",
+      "+3.",
+      "+ 4."
+    ],
+    "answer": 2,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 11",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-12",
+    "prompt": "Số oxi hóa của N trong N₂O là",
+    "options": [
+      "+1.",
+      "+2.",
+      "+3.",
+      "+ 4."
+    ],
+    "answer": 0,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 12",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-13",
+    "prompt": "Số oxi hóa của Ca trong hợp chất Ca₃(PO₄)₂ là",
+    "options": [
+      "+1.",
+      "+2.",
+      "+3.",
+      "+ 4."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 13",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-14",
+    "prompt": "Trong hợp chất SO₃, số oxi hóa của sulfur (lưu huỳnh) là",
+    "options": [
+      "+2",
+      "+3.",
+      "+ 5.",
+      "+6."
+    ],
+    "answer": 3,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 14",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-15",
+    "prompt": "Fe₂O₃ là thành phần chính quặng hematit đỏ, dùng để luyện gang. Số oxi hóa của iron (sắt) trong Fe₂O₃ là",
+    "options": [
+      "+3",
+      "3+.",
+      "3.",
+      "-3."
+    ],
+    "answer": 0,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 15",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-16",
+    "prompt": "Amonia (NH₃) là nguyên liệu sản xuất nitric acid và nhiều loại phân bón. Số oxi hóa của nitrogen trong amonia là",
+    "options": [
+      "3",
+      "0.",
+      "+3.",
+      "-3."
+    ],
+    "answer": 3,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 16",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-17",
+    "prompt": "Cromium có số oxi hóa +2 trong hợp chất nào sau đây?",
+    "options": [
+      "Cr(OH)₃",
+      "Na₂CrO₄.",
+      "CrCl₂",
+      "Cr₂O₃."
+    ],
+    "answer": 2,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 17",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-18",
+    "prompt": "Cho các chất sau: Cl₂; HCl; NaCl; KClO₃; HClO₄; số oxi hóa của nguyên tử Cl trong phân tử các chất trên lần lượt là",
+    "options": [
+      "0; +1; +1; +5; +7.",
+      "0; -1; -1; +5; +7.",
+      "1; -1; -1; -5; -7.",
+      "0; 1; 1; 5; 7."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 18",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-21",
+    "prompt": "Phát biểu nào sau đây là đúng?",
+    "options": [
+      "Số oxi hóa của nguyên tử trong bất kì đơn chất hóa học nào đều bằng 0.",
+      "Tổng số oxi hóa của tất cả các nguyên tử trong một phân tử và trong ion đa nguyên tử bằng 0.",
+      "Trong tất cả các hợp chất, hydrogen luôn có số oxi hóa là +1.",
+      "Trong tất các các hợp chất, oxygen luôn có số oxi hóa là -2."
+    ],
+    "answer": 0,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 21",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-22",
+    "prompt": "Phát biểu nào sau đây không đúng?",
+    "options": [
+      "Số oxi hóa của một nguyên tử một nguyên tố trong hợp chất là điện tích của ngyên tử đó với giả thiết đó là hợp chất ion.",
+      "Trong hợp chất, oxygen có số oxi hóa bằng -2, trừ một số trường hợp ngoại lệ.",
+      "Số oxi hóa của hydrogen trong các hydrogen kim loại bằng +1.",
+      "Các nguyên tố phi kim có số oxi hóa thay đổi tùy thuộc vào hợp chất chứa chúng."
+    ],
+    "answer": 2,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 22",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-23",
+    "prompt": "Số oxi hóa của chromium (Cr) trong Na₂CrO₄ là",
+    "options": [
+      "-2",
+      "+2",
+      "+6",
+      "-6"
+    ],
+    "answer": 2,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 23",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "foundation-25",
+    "prompt": "Số oxi hóa của Cl trong các chất NaClO, NaClO₂, NaClO₃, NaClO₄ lần lượt là",
+    "options": [
+      "-1, +3, +5, +7",
+      "+1, -3, +5, -2",
+      "+1, +3, +5, +7",
+      "+1. +3, -5, +7."
+    ],
+    "answer": 2,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa · Câu 25",
+    "explanation": "Tính số oxi hóa theo quy tắc tổng đại số; H thường +1 (trừ hydride kim loại: −1), O thường −2 (trừ peroxide, F₂O và các ngoại lệ khác).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-1",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Cu + HNO₃ (đặc, nóng) → Cu(NO₃)₂ + NO₂ + H₂O",
+    "options": [
+      "10.",
+      "11.",
+      "8.",
+      "9."
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 1",
+    "explanation": "Cu + 4HNO₃ (đặc) → Cu(NO₃)₂ + 2NO₂ + 2H₂O. Tổng hệ số = 1+4+1+2+2 = 10.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-2",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Mg + HNO₃ → Mg(NO₃)₂ + N₂O + H₂O",
+    "options": [
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 2",
+    "explanation": "4Mg + 10HNO₃ → 4Mg(NO₃)₂ + N₂O + 5H₂O. Tổng hệ số = 4+10+4+1+5 = 24.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-3",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Zn + HNO₃ loãng → Zn(NO₃)₂ + N₂ + H₂O",
+    "options": [
+      "25",
+      "26",
+      "27",
+      "29"
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 3",
+    "explanation": "5Zn + 12HNO₃ → 5Zn(NO₃)₂ + N₂ + 6H₂O. Tổng hệ số = 5+12+5+1+6 = 29.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-4",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Al + HNO₃ loãng → Al(NO₃)₃ + NH₄NO₃ + H₂O",
+    "options": [
+      "58",
+      "54",
+      "60",
+      "56"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 4",
+    "explanation": "8Al + 30HNO₃ → 8Al(NO₃)₃ + 3NH₄NO₃ + 9H₂O. Tổng hệ số = 8+30+8+3+9 = 58.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-5",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Al + H₂SO₄ (đặc, nóng) → Al₂(SO₄)₃ + SO₂ + H₂O",
+    "options": [
+      "16",
+      "20",
+      "18",
+      "22"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 5",
+    "explanation": "2Al + 6H₂SO₄ (đặc, nóng) → Al₂(SO₄)₃ + 3SO₂ + 6H₂O. Tổng hệ số = 2+6+1+3+6 = 18.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-6",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Fe(OH)₂ + HNO₃ → Fe(NO₃)₃ + NO + H₂O",
+    "options": [
+      "20",
+      "23",
+      "26",
+      "25"
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 6",
+    "explanation": "3Fe(OH)₂ + 10HNO₃ → 3Fe(NO₃)₃ + NO + 8H₂O. Tổng hệ số = 3+10+3+1+8 = 25.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-7",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O",
+    "options": [
+      "32",
+      "34",
+      "35",
+      "30"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 7",
+    "explanation": "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O. Tổng hệ số = 2+16+2+2+5+8 = 35.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-8",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: K₂Cr₂O₇ + HCl → KCl + CrCl₃ + Cl₂ + H₂O",
+    "options": [
+      "29",
+      "28",
+      "3",
+      "27"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 8",
+    "explanation": "K₂Cr₂O₇ + 14HCl → 2KCl + 2CrCl₃ + 3Cl₂ + 7H₂O. Tổng hệ số = 1+14+2+2+3+7 = 29.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-9",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Fe₃O₄ + HNO₃ → Fe(NO₃)₃ + NO + H₂O",
+    "options": [
+      "45",
+      "55",
+      "47",
+      "48"
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 9",
+    "explanation": "3Fe₃O₄ + 28HNO₃ → 9Fe(NO₃)₃ + NO + 14H₂O. Tổng hệ số = 3+28+9+1+14 = 55.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-10",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeSO₄ + K₂Cr₂O₇ + H₂SO₄ → Fe₂(SO₄)₃ + K₂SO₄ + Cr₂(SO₄)₃ + H₂O",
+    "options": [
+      "25",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 10",
+    "explanation": "6FeSO₄ + K₂Cr₂O₇ + 7H₂SO₄ → 3Fe₂(SO₄)₃ + K₂SO₄ + Cr₂(SO₄)₃ + 7H₂O. Tổng hệ số = 26.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-11",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: H₂O₂ + KMnO₄ + H₂SO₄ → K₂SO₄ + MnSO₄ + O₂ + H₂O",
+    "options": [
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 11",
+    "explanation": "5H₂O₂ + 2KMnO₄ + 3H₂SO₄ → K₂SO₄ + 2MnSO₄ + 5O₂ + 8H₂O. Tổng hệ số = 26.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-12",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: SO₂ + KMnO₄ + H₂O → K₂SO₄ + MnSO₄ + H₂SO₄",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 12",
+    "explanation": "5SO₂ + 2KMnO₄ + 2H₂O → K₂SO₄ + 2MnSO₄ + 2H₂SO₄. Tổng hệ số = 14.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-13",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: SO₂ + Fe₂(SO₄)₃ + H₂O → H₂SO₄ + FeSO₄",
+    "options": [
+      "8",
+      "14",
+      "6",
+      "10"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 13",
+    "explanation": "SO₂ + Fe₂(SO₄)₃ + 2H₂O → 2H₂SO₄ + 2FeSO₄. Tổng hệ số = 8.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-14",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: SO₂ + K₂Cr₂O₇ + H₂SO₄ → K₂SO₄ + Cr₂(SO₄)₃ + H₂O",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "15"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 14",
+    "explanation": "3SO₂ + K₂Cr₂O₇ + H₂SO₄ → K₂SO₄ + Cr₂(SO₄)₃ + H₂O. Tổng hệ số = 3+1+1+1+1+1=8.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-15",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeSO₄ + KMnO₄ + H₂SO₄ → Fe₂(SO₄)₃ + K₂SO₄ + MnSO₄ + H₂O",
+    "options": [
+      "35",
+      "34",
+      "36",
+      "38"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 15",
+    "explanation": "10FeSO₄ + 2KMnO₄ + 8H₂SO₄ → 5Fe₂(SO₄)₃ + K₂SO₄ + 2MnSO₄ + 8H₂O. Tổng hệ số = 36.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-16",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: KBr + PbO₂ + HNO₃ → Pb(NO₃)₂ + KNO₃ + Br₂ + H₂O",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 16",
+    "explanation": "2KBr + PbO₂ + 4HNO₃ → Pb(NO₃)₂ + 2KNO₃ + Br₂ + 2H₂O. Tổng hệ số = 13.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-18",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: NO + K₂Cr₂O₇ + H₂SO₄ → K₂SO₄ + Cr₂(SO₄)₃ + HNO₃ + H₂O",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "20"
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 18",
+    "explanation": "Lập các quá trình oxi hóa và khử, quy đồng electron rồi cân bằng số nguyên tử. Cộng tất cả hệ số nguyên tối giản của các chất ở hai vế.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-19",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeS₂ + O₂ → Fe₂O₃ + SO₂",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 19",
+    "explanation": "4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂. Tổng hệ số = 4+11+2+8 = 25.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-20",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeS + HNO₃ → Fe(NO₃)₃ + NO + H₂SO₄ + H₂O",
+    "options": [
+      "25",
+      "15",
+      "14",
+      "18"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 20",
+    "explanation": "FeS + 6HNO₃ → Fe(NO₃)₃ + 3NO + H₂SO₄ + 2H₂O. Tổng hệ số = 14.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-21",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeS + H₂SO₄ đặc → Fe₂(SO₄)₃ + SO₂ + H₂O",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 21",
+    "explanation": "2FeS + 10H₂SO₄ (đặc, nóng) → Fe₂(SO₄)₃ + 9SO₂ + 10H₂O. Tổng hệ số = 32.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-22",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: Cu₂S + HNO₃ → Cu(NO₃)₂ + NO + H₂SO₄ + H₂O",
+    "options": [
+      "48",
+      "50",
+      "54",
+      "52"
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 22",
+    "explanation": "3Cu₂S + 22HNO₃ → 6Cu(NO₃)₂ + 10NO + 3H₂SO₄ + 8H₂O. Tổng hệ số = 52.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-23",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeS₂ + H₂SO₄ đặc → Fe₂(SO₄)₃ + SO₂ + H₂O",
+    "options": [
+      "46",
+      "44",
+      "48",
+      "50"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 23",
+    "explanation": "2FeS₂ + 14H₂SO₄ (đặc, nóng) → Fe₂(SO₄)₃ + 15SO₂ + 14H₂O. Tổng hệ số = 46.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-24",
+    "prompt": "Tính tổng các hệ số nguyên tối giản khi cân bằng phương trình: FeS₂ + HNO₃ + HCl → NO + FeCl₃ + H₂SO₄ + H₂O",
+    "options": [
+      "19",
+      "24",
+      "2",
+      "20"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 24",
+    "explanation": "Lập các quá trình oxi hóa và khử, quy đồng electron rồi cân bằng số nguyên tử. Cộng tất cả hệ số nguyên tối giản của các chất ở hai vế.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-26",
+    "prompt": "aFeSO₄ + bCl₂ → cFe₂(SO₄)₃ + dFeCl3 Tỉ lệ a :c là",
+    "options": [
+      "4 :1.",
+      "3 :2.",
+      "2 :1.",
+      "3 :1."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 26",
+    "explanation": "Lập các quá trình oxi hóa và khử, quy đồng electron rồi cân bằng số nguyên tử. Cộng tất cả hệ số nguyên tối giản của các chất ở hai vế.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-27",
+    "prompt": "Al + HNO₃ → Al(NO₃)₃ + NO + NO₂ + H₂O ( biết nNO :nNO2 = 1:1)",
+    "options": [
+      "45",
+      "18",
+      "41",
+      "48"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 27",
+    "explanation": "Lập các quá trình oxi hóa và khử, quy đồng electron rồi cân bằng số nguyên tử. Cộng tất cả hệ số nguyên tối giản của các chất ở hai vế.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-28",
+    "prompt": "Mg + H₂SO₄ → MgSO₄ + S + H₂S + H₂O (Biết nS :nH2S = 2 :1 )",
+    "options": [
+      "48",
+      "36",
+      "19",
+      "54"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 28",
+    "explanation": "Lập các quá trình oxi hóa và khử, quy đồng electron rồi cân bằng số nguyên tử. Cộng tất cả hệ số nguyên tối giản của các chất ở hai vế.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "balance_5-31",
+    "prompt": "Trong phản ứng đốt cháy CuFeS₂ tạo ra sản phẩm gồm: CuO; Fe₂O₃ và SO₂ thì một phân tử CuFeS₂ sẽ :",
+    "options": [
+      "nhận 13 e",
+      "nhận 12 e",
+      "nhường 13 e",
+      "nhường 12 e"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử (phần 5) · Câu 31",
+    "explanation": "Lập các quá trình oxi hóa và khử, quy đồng electron rồi cân bằng số nguyên tử. Cộng tất cả hệ số nguyên tối giản của các chất ở hai vế.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-1",
+    "prompt": "Hoà tan hoàn toàn 2,4 gam Mg bằng dung dịch H₂SO₄ loãng, dư thu được V lít khí H₂ (đkc). Giá trị của V là",
+    "options": [
+      "1,2395.",
+      "3,7185.",
+      "4,958.",
+      "2,479."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 1",
+    "explanation": "n(Mg)=2,4/24=0,10 mol. Mg → Mg²⁺ + 2e; 2H⁺ + 2e → H₂. Suy ra n(H₂)=0,10 mol; V=0,10×24,79=2,479 L.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-2",
+    "prompt": "Hòa tan hòa toàn 2,4 g kim loại Mg vào dung dịch HNO₃ loãng, chỉ thu được m gam khí N₂, là sản phẩm khử duy nhất (đkc). Giá trị của m là",
+    "options": [
+      "0,56 gam.",
+      "1,12 gam.",
+      "1,68 gam.",
+      "2,24 gam."
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 2",
+    "explanation": "n(Mg)=0,10 mol nên n(e nhường)=0,20 mol. Mỗi N₂ nhận 10e (2N: +5 → 0), n(N₂)=0,20/10=0,02 mol; m(N₂)=0,02×28=0,56 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-3",
+    "prompt": "Hòa tan hết m gam Fe vào trong dung dịch HNO₃ loãng thu được 2,479 lít NO (đkc) và dung dịch X chỉ chứa muối sắt (III) nitrat. Giá trị của m là",
+    "options": [
+      "2,8.",
+      "5,6.",
+      "8,4.",
+      "11,2."
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 3",
+    "explanation": "n(NO)=2,479/24,79=0,10 mol; N(+5) → N(+2) nhận 3e nên n(e)=0,30 mol. Fe → Fe³⁺+3e, n(Fe)=0,10 mol, m=5,6 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-4",
+    "prompt": "Hòa tan 16,8 gam Fe bằng dung dịch HNO₃ loãng dư, sinh ra V lít khí NO (sản phẩm khử duy nhất, ở đkc). Giá trị của V là",
+    "options": [
+      "3,7185.",
+      "2,479.",
+      "7,437.",
+      "4,958."
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 4",
+    "explanation": "n(Fe)=16,8/56=0,30 mol, Fe → Fe³⁺ nhường 0,90 mol e. N(+5)→N(+2) nhận 3e/NO, n(NO)=0,30 mol. V=0,30×24,79=7,437 L.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-5",
+    "prompt": "Hòa tan hoàn toàn 2,4 gam kim loại Mg vào dung dịch HNO₃ loãng, chỉ thu được V lít khí N₂ sản phẩm khử duy nhất (đkc). Giá trị của V là",
+    "options": [
+      "0,7437 lít.",
+      "7,437 lít.",
+      "0,4958 lít.",
+      "4,958 lít."
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 5",
+    "explanation": "n(Mg)=0,10 mol ⇒ n(e)=0,20 mol. Mỗi N₂ nhận 10e; n(N₂)=0,02 mol; V=0,02×24,79=0,4958 L.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-6",
+    "prompt": "Hoàn tan hoàn toàn 1,92 gam Cu bằng dung dịch HNO₃, thu được x mol NO₂ (là sản phẩm khử duy nhất của N+5). Giá tri của x là",
+    "options": [
+      "0,06.",
+      "0,18.",
+      "0,30.",
+      "0,12."
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 6",
+    "explanation": "n(Cu)=1,92/64=0,03 mol. Cu⁰ → Cu²⁺ nhường 2e, tổng 0,06 mol e; N(+5)→N(+4) trong NO₂ nhận 1e. x=n(NO₂)=0,06 mol.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-7",
+    "prompt": "Hòa tan hoàn toàn m gam Al bằng dung dịch HNO₃ loãng, thu được 0,015 mol khí N₂O (sản phẩm khử duy nhất) và dung dịch X. Số mol axit HNO₃ đã tham gia phản ứng là",
+    "options": [
+      "0,17.",
+      "0,15.",
+      "0,19.",
+      "0,12."
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 7",
+    "explanation": "0,015 mol N₂O nhận 0,015×8=0,12 mol e. n(Al)=0,12/3=0,04 mol. HNO₃ tạo Al(NO₃)₃: 0,12 mol; HNO₃ tạo N₂O: 0,03 mol; tổng 0,15 mol.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-8",
+    "prompt": "Cho m gam Al phản ứng hoàn toàn với dung dịch HNO₃ loãng (dư), thu được 4,958 lít khí NO (đkc, sản phẩm khử duy nhất). Giá trị của m là",
+    "options": [
+      "4,05.",
+      "8,10.",
+      "2,70.",
+      "5,40."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 8",
+    "explanation": "n(NO)=4,958/24,79=0,20 mol ⇒ n(e nhận)=0,20×3=0,60 mol. Al → Al³⁺+3e nên n(Al)=0,20 mol ⇒ m=5,40 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-9",
+    "prompt": "Dùng K₂Cr₂O₇ oxi hóa hết 0,6 mol FeSO₄ trong môi trường H₂SO₄ loãng dư thu được Cr₂(SO₄)₃, Fe₂(SO₄)₃ và H₂O. Khối lượng K₂Cr₂O₇ cần dùng là",
+    "options": [
+      "14,7 g.",
+      "9,8 g.",
+      "58,8 g.",
+      "29,4 g."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 9",
+    "explanation": "Fe²⁺ → Fe³⁺ cho 1e, 0,60 mol FeSO₄ nhường 0,60 mol e. Mỗi Cr₂O₇²⁻ nhận 6e nên n(K₂Cr₂O₇)=0,10 mol; m=0,10×294=29,4 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-10",
+    "prompt": "Cho potassium iodide (KI) tác dụng với potassium permanganate (KMnO₄) trong dung dịch sulfuric acid (H₂SO₄), thu được 3,02 g manganese(II) sulfate (MnSO₄), I₂ và K₂SO₄. Khối lượng iodine (I₂) thu được là",
+    "options": [
+      "25,4.",
+      "12,7.",
+      "38,1.",
+      "2,54."
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 10",
+    "explanation": "n(MnSO₄)=3,02/151=0,020 mol ⇒ n(MnO₄⁻)=0,020 mol, nhận 5e mỗi ion. Tổng e nhận 0,10 mol; 2I⁻→I₂+2e ⇒ n(I₂)=0,05 mol ⇒ m=12,7 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-11",
+    "prompt": "Hoà tan 14 g Fe trong dung dịch H₂SO₄ loãng, dư, thu được dung dịch X. Thêm dung dịch KMnO₄ 1M vào dung dịch X. Biết KMnO₄ có thể oxi hoá FeSO₄ trong môi trường H₂SO₄ thành Fe₂(SO₄)₃ và bị khử thành MnSO₄. Phản ứng xảy ra hoàn toàn. Thể tích dung dịch KMnO₄ 1M đã phản ứng là",
+    "options": [
+      "50 mL.",
+      "100 mL.",
+      "150 mL.",
+      "200 mL."
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 11",
+    "explanation": "n(Fe)=14/56=0,25 mol và sau phản ứng acid loãng tạo Fe²⁺. Oxi hóa Fe²⁺ lên Fe³⁺ cần 0,25 mol e; mỗi MnO₄⁻ nhận 5e ⇒ n=0,05 mol ⇒ V=0,050 L=50 mL.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-12",
+    "prompt": "Cho 19,2 gam kim loại M tan hết trong dung dịch HNO₃ dư thu được 4,958 lít khí NO duy nhất (đkc). Kim loại M là",
+    "options": [
+      "Fe.",
+      "Mg.",
+      "Al.",
+      "Cu."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 12",
+    "explanation": "n(NO)=4,958/24,79=0,20 mol ⇒ e nhận=0,60 mol. Cu có n=19,2/64=0,30 mol, mỗi Cu nhường 2e ⇒ 0,60 mol e, phù hợp; chọn Cu.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-13",
+    "prompt": "Hoà tan hết 16,2gam kim loại M bằng dung dịch HNO₃ được 6,1975 lít khí X gồm NO và N₂ có khối lượng là 7,2g. Biết rằng N+2 và N₀ là sản phẩm khử của N+5. Kim loại M là",
+    "options": [
+      "Fe.",
+      "Al.",
+      "Zn.",
+      "Mg."
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 13",
+    "explanation": "n khí=6,1975/24,79=0,25 mol. Gọi n(NO)=x, n(N₂)=y: x+y=0,25; 30x+28y=7,2 ⇒ x=0,10; y=0,15. Electron nhận=3x+10y=1,80 mol. Al nhường 3e, n(Al)=0,60 mol; m=16,2 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-14",
+    "prompt": "Hoà tan hết 2,4g kim loại M bằng dung dịch HNO₃ dư được 0,4958 lít khí N₂ là sản phẩm khử duy nhất đkc. Kim loại M là",
+    "options": [
+      "Zn.",
+      "Mg.",
+      "Al.",
+      "Ca."
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 14",
+    "explanation": "n(N₂)=0,4958/24,79=0,020 mol, nhận 0,20 mol e. Mg nhường 2e, n(Mg)=0,10 mol, m=2,4 g. Vậy M là Mg.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-15",
+    "prompt": "Cho 0,04 mol Mg tan hết trong dung dịch HNO₃ thấy thoát ra 0,01 mol khí X là sản phẩm khử duy nhất (đkc). Khí X là",
+    "options": [
+      "N₂.",
+      "NH₃.",
+      "NO.",
+      "N₂O."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 15",
+    "explanation": "Mg nhường 2×0,04=0,08 mol electron. Có 0,01 mol khí X ⇒ mỗi phân tử nhận 8e; N₂O là sản phẩm khử phù hợp (2N: +5 → tổng +2).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-16",
+    "prompt": "Hòa tan hoàn toàn 6,5 gam kim loại Zn vào dung dịch HNO₃ loãng, chỉ thu được 0,4958 lít khí X là sản phẩm khử duy nhất (đkc). Khí X là",
+    "options": [
+      "N₂.",
+      "NO.",
+      "N₂O.",
+      "NO₂."
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 16",
+    "explanation": "n(Zn)=6,5/65=0,10 mol, nhường 0,20 mol e. n khí X=0,4958/24,79=0,02 mol ⇒ 10e/phân tử. Đó là N₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-17",
+    "prompt": "Hoà tan 11,2 gam Fe trong HNO₃ dư tạo thành 7,437 lít (đkc)hỗn hợp khí gồm NO và khí X có tỉ lệ thể tích 1:1. Khí X là",
+    "options": [
+      "N₂O₅.",
+      "N₂O.",
+      "NO₂.",
+      "N₂."
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 17",
+    "explanation": "n(Fe)=11,2/56=0,20 mol ⇒ e nhường=0,60 mol. n(NO)=n(X)=7,437/(2×24,79)=0,15 mol. NO nhận 0,45 mol e; X nhận 0,15 mol e, tức 1e/phân tử ⇒ X là NO₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-18",
+    "prompt": "Hoà tan hết 2,16 gam FeO trong 0,1 mol HNO₃ vừa đủ thấy thoát ra khí X là sản phẩm khử duy nhất. Khí X là",
+    "options": [
+      "NO₂.",
+      "N₂.",
+      "N₂O.",
+      "NO."
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 18",
+    "explanation": "n(FeO)=2,16/72=0,03 mol ⇒ Fe²⁺→Fe³⁺ nhường 0,03 mol e. HNO₃ dùng tạo Fe(NO₃)₃: 0,09 mol; còn 0,01 mol cho sản phẩm khử. Mỗi N nhận 3e ⇒ khí NO.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-19",
+    "prompt": "Cho 3,6 gam Mg tác dụng hết với dung dịch HNO₃ (dư), sinh ra 0,7437 lít khí X (sản phẩm khử duy nhất, ở đkc). Khí X là",
+    "options": [
+      "N₂O.",
+      "NO₂.",
+      "N₂.",
+      "NO."
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 19",
+    "explanation": "n(Mg)=3,6/24=0,15 mol nhường 0,30 mol e. n(X)=0,7437/24,79=0,03 mol ⇒ mỗi phân tử khí nhận 10e. X là N₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-20",
+    "prompt": "Cho 0,05 mol Mg phản ứng vừa đủ với 0,12 mol HNO₃ giải phóng ra khí X là sản phẩm khử duy nhất. Khí X là",
+    "options": [
+      "NH₃.",
+      "NO.",
+      "N₂.",
+      "N₂O"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 20",
+    "explanation": "0,05 mol Mg nhường 0,10 mol electron. Tạo Mg(NO₃)₂ cần 0,10 mol HNO₃; 0,02 mol HNO₃ còn lại làm chất oxi hóa, tạo 0,01 mol N₂ nhận 0,10 mol electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-21",
+    "prompt": "Hòa tan hết 1,84 gam hỗn hợp Cu và Fe trong dung dịch HNO₃ dư, thu được 0,01 mol NO và 0,04 mol NO₂. Số mol Fe và Cu trong hỗn hợp ban đầu lần lượt là",
+    "options": [
+      "0,02 và 0,03.",
+      "0,01 và 0,02.",
+      "0,01 và 0,03.",
+      "0,02 và 0,04."
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 21",
+    "explanation": "NO nhận 0,01×3=0,03 mol e và NO₂ nhận 0,04×1=0,04 mol e; tổng=0,07. Chọn n(Fe)=0,01, n(Cu)=0,02 mol: e nhường=0,03+0,04=0,07; khối lượng=0,56+1,28=1,84 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-22",
+    "prompt": "Hòa tan hoàn toàn m gam Al vào HNO₃ loãng dư thu được hỗn hợp khí gồm 0,015 mol N₂O và 0,01 mol NO (phản ứng không tạo muối amoni). Giá trị của m là",
+    "options": [
+      "8,1 g.",
+      "1,35 g.",
+      "13,5 g.",
+      "0,81 g."
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 22",
+    "explanation": "N₂O nhận 0,015×8=0,12 mol e; NO nhận 0,01×3=0,03 mol e, tổng=0,15. n(Al)=0,15/3=0,05 mol ⇒ m=1,35 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-23",
+    "prompt": "Hòa tan Fe trong dung dịch HNO₃ loãng dư thu được hỗn hợp khí gồm 0,03 mol NO₂ và 0,02 mol NO. Khối lượng Fe đã phản ứng là",
+    "options": [
+      "0,56 gam.",
+      "1,2395 gam.",
+      "1,68 gam.",
+      "2,479 gam."
+    ],
+    "answer": 2,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 23",
+    "explanation": "N(+5)→NO₂ nhận 1e; N(+5)→NO nhận 3e. Tổng e=0,03×1+0,02×3=0,09 mol. Fe→Fe³⁺+3e ⇒ n(Fe)=0,03 mol ⇒ m=1,68 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-25",
+    "prompt": "Hòa tan 0,1 mol Al và 0,3 mol Mg trong dung dịch H₂SO₄ đặc, nóng, dư thì thu được V lít khí SO₂ (đkc, sản phẩm khử duy nhất của S+6). Giá trị của V là",
+    "options": [
+      "1,4874.",
+      "9,916.",
+      "11,1555.",
+      "3,09875."
+    ],
+    "answer": 2,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 25",
+    "explanation": "Al nhường 0,1×3=0,3 mol e; Mg nhường 0,3×2=0,6 mol e; tổng 0,9. S(+6)→S(+4) trong SO₂ nhận 2e, n(SO₂)=0,45 mol ⇒ V=11,1555 L.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-26",
+    "prompt": "Oxide hoá hoàn toàn 3,9 g hỗn hợp kim loại X gồm Mg và Al cần dùng hết 2,479 lít khí oxi (đkc). Thành phần % khối lượng Mg và Al trong X lần lượt là là",
+    "options": [
+      "30% và 70%.",
+      "31% và 69%.",
+      "30,1% và 69,3%.",
+      "30,8% và 69,2%."
+    ],
+    "answer": 3,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 26",
+    "explanation": "Gọi n(Mg)=a, n(Al)=b: 24a+27b=3,9; 2a+3b=4×(2,479/24,79)=0,4. Suy ra a=0,05 và b=0,10. m(Mg)=1,2 g ⇒ %Mg≈30,8%.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-27",
+    "prompt": "Đốt cháy hoàn toàn 8,9 gam hỗn hợp Mg và Zn bằng 2,479 lít khí O₂ (vừa đủ) thu được hỗn hợp hai oxide. Khối lượng của Mg và Zn lần lượt là",
+    "options": [
+      "2,4 gam và 6,5 gam.",
+      "4,8 gam và 4,1 gam.",
+      "1,2 gam và 7,5 gam.",
+      "2,7 gam và 6,2 gam"
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 27",
+    "explanation": "n(O₂)=0,10 mol ⇒ e nhận=0,40 mol. Hai kim loại đều lên +2, nên n(Mg)+n(Zn)=0,20; 24n(Mg)+65n(Zn)=8,9. Kết quả n(Mg)=n(Zn)=0,10 mol ⇒ 2,4 g và 6,5 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-28",
+    "prompt": "Hòa tan hoàn toàn 13,8 gam hỗn hợp X gồm Al, Fe vào dung dịch H₂SO₄ loãng, thu được 11,1555 lít khí (đkc). Phần trăm về khối lượng của Al trong X là",
+    "options": [
+      "58,70%.",
+      "20,24%.",
+      "39,13%.",
+      "76,91%."
+    ],
+    "answer": 2,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 28",
+    "explanation": "n(H₂)=11,1555/24,79=0,45 mol, electron nhận=0,90 mol. Đặt n(Al)=a, n(Fe)=b: 27a+56b=13,8 và 3a+2b=0,90 ⇒ a=0,20; b=0,15. %m(Al)=5,4/13,8×100=39,13%.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-31",
+    "prompt": "Cho 9,2 gam hỗn hợp gồm Zn và Al phản ứng hoàn toàn với lượng dư dung dịch H₂SO₄ đặc, nóng thu được 6,1975 lít khí SO₂ (ở đkc, là sản phẩm khử duy nhất). Khối lượng Al có trong hỗn hợp là",
+    "options": [
+      "2,7 gam.",
+      "5,4 gam.",
+      "8,1 gam.",
+      "6,75 gam."
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 31",
+    "explanation": "n(SO₂)=6,1975/24,79=0,25 mol ⇒ e nhận=0,50 mol. Gọi số mol Zn=a, Al=b, có 65a+27b=9,2 và 2a+3b=0,50 ⇒ a=b=0,10. m(Al)=2,7 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-32",
+    "prompt": "Cho m gam Cu phản ứng hết với dung dịch HNO₃ thu được 9,916 lít (đkc) hỗn hợp khí NO và NO₂ có khối lượng là 15,2 gam. Giá trị của m là",
+    "options": [
+      "25,6.",
+      "16.",
+      "2,56.",
+      "8."
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 32",
+    "explanation": "n khí=9,916/24,79=0,40 mol. Đặt n(NO)=x, n(NO₂)=y: x+y=0,40 và 30x+46y=15,2 ⇒ x=y=0,20. e nhận=3x+y=0,80 mol; n(Cu)=0,40 ⇒ m(Cu)=25,6 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-33",
+    "prompt": "Cho 7,437 lít hỗn hợp khí X gồm Cl₂ và O₂ tác dụng vừa đủ với hỗn hợp Y gồm 0,2 mol Al và 0,1 mol Mg. Số mol khí Cl₂ trong hỗn hợp X là",
+    "options": [
+      "0,15.",
+      "0,3.",
+      "0,2.",
+      "0,25."
+    ],
+    "answer": 2,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 33",
+    "explanation": "n(Cl₂)+n(O₂)=7,437/24,79=0,30. Al và Mg nhường tổng 0,2×3+0,1×2=0,80 mol e. Gọi n(Cl₂)=a, n(O₂)=b: 2a+4b=0,80 ⇒ a=0,20 mol.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-34",
+    "prompt": "Cho m gam Cu tác dụng hết với dung dịch HNO₃ thu được 9,916 lít hỗn hợp NO và NO₂ có khối lượng 15,2 gam. Giá trị của m là",
+    "options": [
+      "25,6 g.",
+      "16,0 g.",
+      "19,2 g.",
+      "12,8 g."
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 34",
+    "explanation": "Tương tự câu về Cu với NO, NO₂: n khí=0,40; giải hệ số mol theo khối lượng 15,2 g được n(NO)=n(NO₂)=0,20. Tổng electron nhận=0,80 mol ⇒ n(Cu)=0,40 ⇒ m=25,6 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-35",
+    "prompt": "Hoà tan hoàn toàn m gam Al vào dung dịch HNO₃ rất loãng thu được hỗn hợp gồm 0,015 mol N₂O và 0,01 mol NO (không có sản phẩm NH₄NO₃). Giá trị của m là",
+    "options": [
+      "1,35 g.",
+      "0,81 g.",
+      "1,92 g.",
+      "1,08 g."
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 35",
+    "explanation": "N₂O nhận 0,015×8=0,12 mol e; NO nhận 0,01×3=0,03 mol e. Tổng 0,15 mol e ⇒ n(Al)=0,05 mol và m=1,35 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-36",
+    "prompt": "Cho 11g hỗn hợp gồm Al và Fe vào dung dịch HNO₃ dư được 7,437lít NO (ở đkc) là sản phẩm khử duy nhất. Khối lượng của Al và Fe lần lượt là",
+    "options": [
+      "5,6g và 5,4g.",
+      "5,4g và 5,6g.",
+      "4,4g và 6,6g.",
+      "4,6g và 6,4g."
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 36",
+    "explanation": "n(NO)=7,437/24,79=0,30 mol ⇒ nhận 0,90 mol e. Cả Fe→Fe³⁺ và Al→Al³⁺ đều cho 3e, nên n(Fe)+n(Al)=0,30. Với m=11 g, tính được n(Al)=0,20, n(Fe)=0,10 ⇒ m(Al)=5,4 g, m(Fe)=5,6 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-37",
+    "prompt": "Hoà tan hết hỗn hợp gồm 0,05 mol Fe và 0,03 mol Ag vào dung dịch HNO₃ thoát ra V lít hỗn hợp khí A (đkc) gồm NO và NO₂ có tỉ lệ mol tương ứng là 2:3. Giá trị của V.",
+    "options": [
+      "1,2395 lít.",
+      "14,874 lít.",
+      "4,958 lít.",
+      "2,479 lít."
+    ],
+    "answer": 3,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 37",
+    "explanation": "Fe nhường 0,05×3=0,15 mol e; Ag nhường 0,03×1=0,03 mol e. Gọi n(NO)=2t, n(NO₂)=3t: 3(2t)+3t=0,18 ⇒ t=0,02. Tổng khí=0,10 mol ⇒ V=2,479 L.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-38",
+    "prompt": "Hòa tan hoàn toàn 19,2 gam kim loại M trong dung dịch HNO₃ dư thu được 9,916 lít (đkc) hỗn hợp khí gồm NO₂ và NO có tỉ lệ thể tích là 3:1. Kim loại M là",
+    "options": [
+      "Ag.",
+      "Cu.",
+      "Fe.",
+      "Al."
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 38",
+    "explanation": "n khí=9,916/24,79=0,40 mol. Tỷ lệ n(NO₂):n(NO)=3:1 nên n(NO₂)=0,30 và n(NO)=0,10. e nhận=0,30+0,30=0,60 mol. Cu có 19,2/64=0,30 mol cho 0,60 mol e; M=Cu.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-39",
+    "prompt": "Hoà tan hết 35,4 gam hỗn hợp Ag và Cu trong dung dịch HNO₃ loãng thu được 6,1975 lít khí duy nhất không màu hoá nâu trong không khí. Khối lượng Ag trong hỗn hợp là",
+    "options": [
+      "16,2 gam.",
+      "19,2 gam.",
+      "32,4 gam.",
+      "35,4 gam."
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 39",
+    "explanation": "n(NO)=6,1975/24,79=0,25 mol ⇒ e nhận=0,75. Đặt n(Ag)=a, n(Cu)=b: a+2b=0,75; 108a+64b=35,4 ⇒ a=0,15; b=0,30. m(Ag)=16,2 g.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "electron-40",
+    "prompt": "Hòa tan 5,95 gam hỗn hợp Zn, Al tỉ lệ mol 1:2 bằng dung dịch HNO₃ loãng dư thu được 0,9916 lít khí ở đkc, là sản phẩm khử X duy nhất chứa nitơ. X là",
+    "options": [
+      "N₂O.",
+      "N₂.",
+      "NO.",
+      "NH₄NO₃."
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 40",
+    "explanation": "Đặt n(Zn)=t, n(Al)=2t: 65t+27×2t=5,95 ⇒ t=0,05 mol. e nhường=0,05×2+0,10×3=0,40. n khí=0,9916/24,79=0,04 ⇒ 10e/phân tử, ứng với N₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-9",
+    "prompt": "Trong phân tử NH₄NO₃ thì số oxi hoá của 2 nguyên tử nitrogen là",
+    "options": [
+      "+1 và + 1",
+      "-4 và +6",
+      "-3 và +5",
+      "-3 và +6"
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 9",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-10",
+    "prompt": "Số oxi hóa của Cl trong các hợp chất HCl, HClO, HClO₃, HClO₄ lần lượt là",
+    "options": [
+      "–1; –3; –5; –7",
+      "+1; +3; +5; +7",
+      "–1; +3; +5; +7",
+      "–1; +1; +5; +7"
+    ],
+    "answer": 3,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.5 Ôn tập chương 4 · Câu 10",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-11",
+    "prompt": "Nhóm nào sau đây gồm các chất vừa có tính oxi hoá, vừa có tính khử?",
+    "options": [
+      "Cl₂, Fe.",
+      "Na, FeO.",
+      "H₂SO₄, HNO₃.",
+      "SO₂, FeO."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 11",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-12",
+    "prompt": "Ammonia (NH₃) là nguyên liệu để sản xuất nitric acid và nhiều loại phân bón. Số oxi hóa của nitrogen trong ammonia là",
+    "options": [
+      "3.",
+      "0.",
+      "+ 3.",
+      "–3."
+    ],
+    "answer": 3,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.5 Ôn tập chương 4 · Câu 12",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-13",
+    "prompt": "Trong phản ứng oxi hoá – khử, chất oxi hoá là chất",
+    "options": [
+      "nhận electron.",
+      "nhường proton.",
+      "nhường electron.",
+      "nhận proton."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 13",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-14",
+    "prompt": "Trong phản ứng hoá học: Fe + H₂SO₄ → FeSO₄ + H₂, mỗi nguyên tử Fe đã",
+    "options": [
+      "nhường 2 electron.",
+      "nhận 2 electron.",
+      "nhường 1 electron.",
+      "nhận 1 electron."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 14",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-15",
+    "prompt": "Trong phản ứng hoá học: 2Na + 2H2O → 2NaOH + H₂, chất oxi hoá là",
+    "options": [
+      "H₂O.",
+      "NaOH.",
+      "Na.",
+      "H₂."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 15",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-16",
+    "prompt": "Cho nước Cl₂ vào dung dịch NaBr xảy ra phản ứng hoá học: Cl₂ + 2NaBr → 2NaCl + Br₂ Trong phản ứng hoá học trên, xảy ra quá trình oxi hoá chất nào?",
+    "options": [
+      "NaCl.",
+      "Br₂.",
+      "Cl₂.",
+      "NaBr."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 16",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-17",
+    "prompt": "Trong phản ứng oxi hoá – khử, chất nhường electron được gọi là",
+    "options": [
+      "chất khử.",
+      "chất oxi hoá.",
+      "acid.",
+      "base."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.5 Ôn tập chương 4 · Câu 17",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-18",
+    "prompt": "Ion có số oxi hoá +2 trong hợp chất nào sau đây?",
+    "options": [
+      "Fe(OH)₃.",
+      "FeCl₃.",
+      "FeSO₄.",
+      "Fe₂O₃."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 18",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-19",
+    "prompt": "Chromium (VI) oxide, CrO₃, là chất rắn, màu đỏ thẫm, vừa là acidic oxide, vừa là chất oxi hoá mạnh. Số oxi hoá của chromium trong oxide trên là",
+    "options": [
+      "0.",
+      "+6.",
+      "+2.",
+      "+3."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 19",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-20",
+    "prompt": "Phản ứng kèm theo sự cho và nhận electron được gọi là phản ứng",
+    "options": [
+      "đốt cháy.",
+      "phân huỷ.",
+      "trao đổi.",
+      "oxi hoá – khử."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.5 Ôn tập chương 4 · Câu 20",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-21",
+    "prompt": "Xét phản ứng điều chế H₂ trong phòng thí nghiệm: Zn + 2HCl → ZnCl₂ + H₂ Chất đóng vai trò chất khử trong phản ứng là",
+    "options": [
+      "H₂.",
+      "ZnCl₂.",
+      "HCl.",
+      "Zn."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.5 Ôn tập chương 4 · Câu 21",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-22",
+    "prompt": "Cho các hợp chất sau: NH₃, NH₄Cl, HNO₃, NO₂. Số hợp chất chứa nguyên tử nitrogen có số oxi hoá -3 là",
+    "options": [
+      "1.",
+      "3.",
+      "2.",
+      "4."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 22",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-23",
+    "prompt": "Nguyên tử sulfur chỉ thể hiện tính khử trong chất nào sau đây?",
+    "options": [
+      "S.",
+      "SO₂.",
+      "H₂SO₄.",
+      "H₂S."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 23",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-25",
+    "prompt": "Hợp chất nào sau đây chứa hai loại nguyên tử iron với số oxi hoá +2 và +3?",
+    "options": [
+      "FeO.",
+      "Fe₃O₄.",
+      "Fe(OH)₃.",
+      "Fe₂O₃."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 25",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-26",
+    "prompt": "Cho các phân tử sau: H₂S, SO₃, CaSO₄, Na₂S, H₂SO₄. Số oxi hoá của nguyên tử S trong các phân tử trên lần lượt là",
+    "options": [
+      "0; +6; +4; +4; +6.",
+      "0; +6; +4; +2; +6.",
+      "+2; +6; +6; -2; +6.",
+      "-2; +6; +6; -2; +6."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 26",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-29",
+    "prompt": "Carbon monoxide, công thức hóa học là CO, là một chất khí không màu, không mùi, bắt cháy và có độc tính cao. Nó là sản phẩm chính trong sự cháy không hoàn toàn của carbon và các hợp chất chứa carbon. Vai trò của carbon trong các phản ứng trên là",
+    "options": [
+      "chất khử.",
+      "chất oxi hóa.",
+      "chất nhận electron.",
+      "chất bị khử."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 29",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-31",
+    "prompt": "Phản ứng nào sau đây là phản ứng oxi hóa – khử?",
+    "options": [
+      "4NH3 + 3O2 → 2N2 + 6H2O",
+      "H₂SO₄ + BaCl₂ → BaSO₄ ↓ + 2HCl",
+      "NH₃ + HCl → NH₄Cl.",
+      "H₂S + 2NaOH → Na₂S + 2H2O"
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 31",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-32",
+    "prompt": "Sự biến đổi biểu diễn sự khử là",
+    "options": [
+      "Fe → Fe²⁺ + 2e.",
+      "Fe → Fe³⁺ + 3e.",
+      "Fe²⁺ → Fe³⁺ + 1e.",
+      "Fe³⁺ + 1e → Fe²⁺."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 32",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-35",
+    "prompt": "Cho phản ứng sau: 10Fe + 6KMnO₄ + 24H₂SO₄ → 5Fe₂(SO₄)₃ + 6MnSO4 + 3K2SO4 + 24H2O. Các nguyên tố có sự thay đổi số oxi hóa trước và sau phản ứng là",
+    "options": [
+      "Fe, K.",
+      "Mn, K.",
+      "Fe, Mn.",
+      "Fe, S, Mn."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 35",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-37",
+    "prompt": "Cho bán phản ứng: Fe²⁺ → Fe³⁺ + 1e. Đây là quá trình",
+    "options": [
+      "oxi hóa.",
+      "khử.",
+      "nhận proton.",
+      "tự oxi hóa – khử."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "4.5 Ôn tập chương 4 · Câu 37",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-39",
+    "prompt": "Trong các phản ứng sau, phản ứng nào HCl đóng vai trò là chất oxi hóa?",
+    "options": [
+      "4HCl + MnO₂ → MnCl₂ + Cl₂ + 2H2O.",
+      "2HCl + Fe → FeCl₂ + H₂.",
+      "4HCl + O₂ → 2H2O + 2Cl2.",
+      "16HCl + 2KMnO4 → 2MnCl2 + 5Cl2 + 8H2O + 2KCl."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.5 Ôn tập chương 4 · Câu 39",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "review-46",
+    "prompt": "Tổng hệ số của các chất trong phản ứng: Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O là",
+    "options": [
+      "18.",
+      "19.",
+      "20.",
+      "21."
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.5 Ôn tập chương 4 · Câu 46",
+    "explanation": "Xác định các số oxi hóa thay đổi; cân bằng số electron nhường và nhận, sau đó cân bằng nguyên tố và điện tích.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-1",
+    "prompt": "Hợp chất nào sau đây có số oxi hóa của N là +5?",
+    "options": [
+      "HNO₂.",
+      "N₂.",
+      "NO.",
+      "HNO₃."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 1 · Câu 1",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-3",
+    "prompt": "Cho quá trình: Fe²⁺ → Fe³⁺+ 1e. Đây là quá trình:",
+    "options": [
+      "Oxi hóa.",
+      "Khử.",
+      "Nhận proton.",
+      "Tự oxi hóa – khử."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 3",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-4",
+    "prompt": "Hợp chất mà nguyên tố Cl có số oxi hoá +3 là",
+    "options": [
+      "NaClO",
+      "NaClO₂",
+      "NaClO₃",
+      "NaClO₄"
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 4",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-5",
+    "prompt": "Trong các hợp chất: MnO₂, MnCl₂, K₂MnO₄, Mn thì số oxi hóa cao nhất của Mn là",
+    "options": [
+      "+2",
+      "+4",
+      "+7",
+      "+6"
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 1 · Câu 5",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-7",
+    "prompt": "Cho phản ứng hoá học: Br₂ + 5Cl₂ + 6H₂O → 2HBrO₃ + 10HCl Câu nào sau đây diễn tả đúng tính chất của các chất phản ứng?",
+    "options": [
+      "Br₂ là chất oxi hoá, Cl₂ là chất khử.",
+      "Br₂ là chất oxi hoá, H₂O là chất khử.",
+      "Br₂ là chất khử, Cl₂ là chất oxi hoá.",
+      "Cl₂ là chất oxi hoá, H₂O là chất khử."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 7",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-8",
+    "prompt": "Trong nhóm các hợp chất nào sau đây, số oxi hóa của S đều là +6?",
+    "options": [
+      "SO₂, SO₃, H₂SO₄, K₂SO₄",
+      "H₂S, H₂SO₄, NaHSO₄, SO₃",
+      "Na₂SO₃, SO₂, MgSO₄, H₂S",
+      "SO₃, H₂SO₄, K₂SO₄, NaHSO₄"
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 1 · Câu 8",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-10",
+    "prompt": "Cho phản ứng: 4HNO₃ (đặc) + Cu → Cu(NO₃)₂ + 2NO2 + 2H2O. Trong phản ứng này, HNO₃ đóng vai trò",
+    "options": [
+      "là chất oxi hóa.",
+      "là chất khử.",
+      "là môi trường.",
+      "vừa là chất oxi hóa vừa là môi trường."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 10",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-11",
+    "prompt": "Trong phản ứng: 6KI + 2KMnO₄ + 4H₂O → 3I₂ + 2MnO2 + 8KOH, chất bị oxi hóa là",
+    "options": [
+      "KI.",
+      "KMnO₄.",
+      "H₂O.",
+      "I₂."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 11",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-12",
+    "prompt": "Trong phản ứng: KClO₃ + 6HBr → KCl + 3Br2 + 3H2O thì HBr",
+    "options": [
+      "là chất oxi hóa.",
+      "vừa là chất oxi hoá vừa là môi trường.",
+      "là chất khử.",
+      "vừa là chất khử vừa là môi trường."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 12",
+    "explanation": "Br trong HBr tăng số oxi hóa từ −1 lên 0 (Br₂), nên HBr là chất khử; đồng thời HBr cung cấp H⁺ để tạo H₂O, đóng vai trò môi trường acid.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-14",
+    "prompt": "Trong các phản ứng dưới đây, phản ứng nào không phải là phản ứng oxi hóa – khử?",
+    "options": [
+      "2Al + 6HCl → 2AlCl3 + 3H2↑.",
+      "FeS + 2HCl → FeCl₂ + H₂S↑.",
+      "2FeCl3 + Fe → 3FeCl2.",
+      "Fe + CuSO₄ → FeSO₄ + Cu."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 14",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-16",
+    "prompt": "Trong phản ứng: 2Fe₃O₄ + 10H₂SO₄ đặc → 3Fe₂(SO₄)₃ + SO₂ + 10H2O thì H₂SO₄ đóng vai trò",
+    "options": [
+      "là chất oxi hóa.",
+      "là chất khử.",
+      "là chất oxi hoá và môi trường.",
+      "là chất khử và môi trường."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 16",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-17",
+    "prompt": "Cho phản ứng: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H2O. Tỉ lệ số phân tử HNO₃ đóng vai trò là chất oxi hóa và tổng số phân tử HNO₃ tham gia phản ứng là",
+    "options": [
+      "3:8.",
+      "3:10.",
+      "2:10.",
+      "2:8."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 17",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-19",
+    "prompt": "Phương trình phản ứng nào sau đây không thể hiện tinh khử của ammonia (NH₃)?",
+    "options": [
+      "4NH3 +5O2 4NO + 6H2O.",
+      "NH₃ + HCl NH₄Cl.",
+      "2NH3 + 3Cl2 6HCl+ N₂.",
+      "4NH3 + 3O2 2N2 + 6H2O."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 19",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-20",
+    "prompt": "Trong phản ứng: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H2O. Số phân tử nitric acid (HNO₃) đóng vai trò chất oxi hoá là",
+    "options": [
+      "8.",
+      "6.",
+      "4.",
+      "2."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 1 · Câu 20",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test1-24",
+    "prompt": "Tìm hệ số của Cl₂ trong phản ứng sau: KMnO₄ + KCl + H₂SO₄ → Cl₂ + MnSO₄ + K₂SO₄ + H₂O",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "Bài test 1 · Câu 24",
+    "explanation": "Xác định các số oxi hóa thay đổi; cân bằng số electron nhường và nhận, sau đó cân bằng nguyên tố và điện tích.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-1",
+    "prompt": "Phát biểu nào dưới đây sai?",
+    "options": [
+      "Phản ứng oxi hoá - khử là phản ứng luôn xảy ra đồng thời sự oxi hoá và sự khử.",
+      "Phản ứng oxi hoá - khử là phản ứng trong đó có sự thay đổi số oxi hoá của một số nguyên tố.",
+      "Phản ứng oxi hoá - khử là phản ứng có sự thay đổi số oxi hoá của tất cả các nguyên tố.",
+      "Phản ứng oxi hoá - khử là phản ứng có sự chuyển electron giữa các chất phản ứng."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 1",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-5",
+    "prompt": "Chất oxi hoá là chất",
+    "options": [
+      "cho e, chứa nguyên tố có số oxi hóa tăng sau phản ứng.",
+      "cho e, chứa nguyên tố có số oxi hóa giảm sau phản ứng.",
+      "nhận e, chứa nguyên tố có số oxi hóa tăng sau phản ứng.",
+      "nhận e, chứa nguyên tố có số oxi hóa giảm sau phản ứng."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 5",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-6",
+    "prompt": "Phát biểu nào sau đây sai?",
+    "options": [
+      "Sự oxi hóa là quá trình chất khử cho e.",
+      "Trong các hợp chất, số oxi hóa O luôn là -2.",
+      "Cacbon có nhiều mức oxi hóa (âm hoặc dương) khác nhau.",
+      "Chất oxi hóa gặp chất khử chưa chắc đã xảy ra phản ứng."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 6",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-7",
+    "prompt": "Phản ứng oxi hóa – khử xảy ra theo chiều tạo thành",
+    "options": [
+      "chất oxi hóa yếu hơn so với ban đầu.",
+      "chất khử yếu hơn so với chất đầu.",
+      "chất oxi hóa (hoặc khử) mới yếu hơn.",
+      "chất oxi hóa (mới) và chất khử (mới) yếu hơn."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 7",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-8",
+    "prompt": "Chất khử mạnh + chất oxi hóa mạnh → chất khử yếu + chất oxi hóa yếu Cho bán phản ứng: Fe²⁺ → Fe³⁺ + 1e. Đây là quá trình",
+    "options": [
+      "oxi hóa.",
+      "khử.",
+      "nhận proton.",
+      "tự oxi hóa – khử."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 8",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-9",
+    "prompt": "Trong phản ứng: MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H2O, vai trò của HCl là",
+    "options": [
+      "chất oxi hóa.",
+      "chất khử.",
+      "tạo môi trường.",
+      "vừa là chất khử vừa tạo môi trường."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 9",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-12",
+    "prompt": "Trong PTHH: 2NO₂ + 2NaOH → NaNO₃ + NaNO₂ + H₂O. Vai trò của nguyên tử nitơ trong phân tử NO₂ là",
+    "options": [
+      "chỉ bị oxi hoá.",
+      "chỉ bị khử.",
+      "không bị oxi hoá, không bị khử.",
+      "vừa bị oxi hoá, vừa bị khử."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 12",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-13",
+    "prompt": "Chọn phản ứng không thuộc loại phản ứng oxi hóa – khử.",
+    "options": [
+      "2Fe + 3Cl2 2FeCl3.",
+      "Fe₃O₄ + 4CO 3Fe + 4CO2.",
+      "2Fe(OH)3 Fe₂O₃ + 3H2O.",
+      "2H2 + O₂ 2H2O."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 13",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-15",
+    "prompt": "Trong phân tử NH₄NO₃ thì số oxi hoá của 2 nguyên tử nitơ là",
+    "options": [
+      "+1 và +1.",
+      "– 4 và +6.",
+      "-3 và +5.",
+      "-3 và +6."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 15",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-16",
+    "prompt": "Số oxi hóa của S trong các phân tử H₂SO₃, S, SO₃, H₂S lần lượt là",
+    "options": [
+      "+6; +8; +6; -2.",
+      "+4; 0; +6; -2.",
+      "+4; -8; +6; -2.",
+      "+4; 0; +4; -2."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 2 · Câu 16",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-17",
+    "prompt": "Số oxi hóa của Mn trong KMnO₄, Fe trong Fe³⁺, S trong SO₃, P trong PO₄³⁻ lần lượt là",
+    "options": [
+      "0, +3, +6, +5.",
+      "+3, +5, 0, +6.",
+      "+7, +3, +6, +5.",
+      "+ 5, +6, + 3, 0."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 2 · Câu 17",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-18",
+    "prompt": "Trong phản ứng: Cl₂(k) + 2KBr (dd) → Br₂ (dd) + 2KCl(dd). Clo đã",
+    "options": [
+      "bị khử.",
+      "bị oxi hóa.",
+      "không bị oxi hóa và không bị khử.",
+      "bị oxi hóa và bị khử."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 18",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-20",
+    "prompt": "Trong phản ứng: 2FeCl₃ + H₂S → 2FeCl₂ + S + 2HCl. Vai trò của H₂S là",
+    "options": [
+      "chất oxi hóa.",
+      "chất khử.",
+      "axit.",
+      "vừa là axit vừa là chất khử."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 20",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-23",
+    "prompt": "Cho quá trình Al → Al³⁺ + 3e, đây là quá trình",
+    "options": [
+      "khử.",
+      "oxi hóa.",
+      "tự oxi hóa – khử.",
+      "nhận proton."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 23",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-24",
+    "prompt": "Cho phản ứng: 2NH₃ + 3Cl₂ → N₂ + 6HCl. Trong đó, NH₃ đóng vai trò",
+    "options": [
+      "là chất khử.",
+      "vừa là chất oxi hoá vừa là chất khử.",
+      "là chất oxi hoá.",
+      "không phải là chất khử, không là chất oxi hoá."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 24",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-26",
+    "prompt": "Chất oxi hoá còn gọi là",
+    "options": [
+      "chất bị khử.",
+      "chất bị oxy hoá.",
+      "Chất có tính khử.",
+      "chất đi khừ."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 26",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-27",
+    "prompt": "Chất khử còn gọi là",
+    "options": [
+      "chất bị khử.",
+      "chất bị oxy hoá.",
+      "Chất có tính khử.",
+      "chất đi oxy hoá."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 27",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-29",
+    "prompt": "Trong phản ứng: CuO + H₂ → Cu + H₂O. Chất oxi hoá là",
+    "options": [
+      "CuO.",
+      "Cu.",
+      "H₂.",
+      "H₂O."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 29",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-30",
+    "prompt": "Trong phản ứng KClO₃ + 6HBr → 3Br₂ + KCl + 3H2O thì HBr",
+    "options": [
+      "vừa là chất oxi hóa, vừa là môi trường.",
+      "là chất khử.",
+      "vừa là chất khử, vừa là môi trường.",
+      "là chất oxi hóa."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 30",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test2-34",
+    "prompt": "Trong phản ứng nào dưới đây HCl thể hiện tính oxi hoá?",
+    "options": [
+      "HCl+ AgNO₃ AgCl+ HNO₃.",
+      "2HCl + Mg MgCl₂+ H₂.",
+      "8HCl + Fe₃O₄ FeCl₂ +2 FeCl₃ +4H2O.",
+      "4HCl + MnO₂ MnCl₂+ Cl₂ + 2H2O."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 2 · Câu 34",
+    "explanation": "Xét sự thay đổi số oxi hóa và quá trình nhường – nhận electron. Chất khử nhường electron; chất oxi hóa nhận electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-1",
+    "prompt": "Cho ion sau: Fe²⁺, Cu²⁺, Ag⁺. Số oxi hóa của các ion sau lần lượt là",
+    "options": [
+      "+2, +2, +1",
+      "2+, 2+, 1+",
+      "-2, -2, -1",
+      "-2, +2, +1"
+    ],
+    "answer": 0,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 3 · Câu 1",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-2",
+    "prompt": "Số oxi hóa của Mn trong đơn chất Mn, của Fe trong FeCl₃, của S trong SO₃, của P trong PO₄³⁻ lần lượt là",
+    "options": [
+      "0, +3, +6, +5",
+      "0, +3, +5, +6",
+      "0, +3, +5, +4",
+      "0, +5, +3, +5"
+    ],
+    "answer": 0,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 3 · Câu 2",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-3",
+    "prompt": "Hợp chất nào sau đây có số oxi hóa của S là –2?",
+    "options": [
+      "FeSO₄.",
+      "Na₂S.",
+      "SO₂.",
+      "H₂SO₃."
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "Bài test 3 · Câu 3",
+    "explanation": "Áp dụng quy tắc: tổng số oxi hóa trong phân tử trung hòa bằng 0; trong ion bằng điện tích ion. Chú ý ngoại lệ H của hydride và O của peroxide.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-7",
+    "prompt": "Trong phản ứng: Zn + CuCl₂ → ZnCl₂ + Cu thì 1 mol copper ion",
+    "options": [
+      "nhận 1 mol e.",
+      "nhường 1 mol e.",
+      "nhận 2 mol e.",
+      "nhường 2 mol e."
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 7",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-8",
+    "prompt": "Trong phản ứng: 2FeCl₃ + H₂S → 2FeCl₂ + S + 2HCl. Vai trò của hydrosulfuric acid là",
+    "options": [
+      "chất oxi hóa.",
+      "chất khử.",
+      "acid.",
+      "vừa là acid vừa là chất khử."
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 8",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-16",
+    "prompt": "Tổng hệ số của các chất trong phản ứng: Fe₃O₄ + HNO₃ →Fe(NO₃)₃ + NO + H₂O.",
+    "options": [
+      "55",
+      "20",
+      "25",
+      "50"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "Bài test 3 · Câu 16",
+    "explanation": "Xác định các số oxi hóa thay đổi; cân bằng số electron nhường và nhận, sau đó cân bằng nguyên tố và điện tích.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-17",
+    "prompt": "Trong phản ứng: 3Cu + 8HNO3 → 3Cu(NO₃)2 + 2NO + 4H2O. Số phân tử HNO₃ đóng vai trò chất oxi hoá là:",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 17",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-19",
+    "prompt": "Cho quá trình Fe²⁺ → Fe³⁺ + 1e, đây là quá trình",
+    "options": [
+      "oxi hóa.",
+      "khử.",
+      "nhận proton.",
+      "tự oxi hóa – khử."
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 19",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-20",
+    "prompt": "Cho quá trình NO₃⁻ + 3e + 4H⁺ → NO + 2H2O, đây là quá trình",
+    "options": [
+      "oxi hóa.",
+      "khử.",
+      "nhận proton.",
+      "tự oxi hóa – khử."
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 20",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "test3-25",
+    "prompt": "Cho KI tác dụng với KMnO₄ trong môi trường H₂SO₄, thu được 1,51 gam MnSO₄. Số mol I₂ tạo thành và KI tham gia phản ứng là",
+    "options": [
+      "0, 025 và 0,050",
+      "0,030 và 0,060",
+      "0,050 và 0,100",
+      "0,050 và 0,050"
+    ],
+    "answer": 0,
+    "level": 3,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 25",
+    "explanation": "Đối chiếu số oxi hóa, vai trò chất tham gia và nguyên tắc bảo toàn electron để xác định phương án.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "case-1",
+    "prompt": "Trong K₂Cr₂O₇, số oxi hóa của Cr là bao nhiêu?",
+    "options": [
+      "+3",
+      "+6",
+      "+7",
+      "+2"
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa và 4.5 Ôn tập · biên soạn lại",
+    "explanation": "K có số oxi hóa +1; O có số oxi hóa −2. Ta có 2(+1) + 2x + 7(−2) = 0, suy ra x = +6.",
+    "hint": "Hãy đặt số oxi hóa của Cr là x và dùng tổng số oxi hóa trong hợp chất trung hòa bằng 0.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "case-2",
+    "prompt": "Xét Cl₂ + 2NaBr → 2NaCl + Br₂. Chất nào bị oxi hóa?",
+    "options": [
+      "Cl₂",
+      "NaBr",
+      "NaCl",
+      "Br₂"
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "Bài test 3 · Câu 5 (chỉnh diễn đạt)",
+    "explanation": "Br trong NaBr có số oxi hóa −1 và tăng thành 0 trong Br₂. Vì nhường electron, NaBr là chất bị oxi hóa (đồng thời là chất khử).",
+    "hint": "Hãy so sánh số oxi hóa của Br trước và sau phản ứng. Chất bị oxi hóa có số oxi hóa tăng.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "case-3",
+    "prompt": "Cân bằng N₂ + H₂ → NH₃. Hệ số nguyên tối giản của H₂ là bao nhiêu?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng phản ứng oxi hóa – khử, Phần 3 · Câu 1",
+    "explanation": "Phương trình đúng: N₂ + 3H₂ → 2NH₃. Nitrogen nhận electron, hydrogen nhường electron và tổng electron nhường bằng tổng electron nhận.",
+    "hint": "Bắt đầu cân bằng N: đặt hệ số 2 trước NH₃, sau đó cân bằng H.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "case-4",
+    "prompt": "Hòa tan hết 2,4 g Mg trong H₂SO₄ loãng dư. Ở điều kiện chuẩn (24,79 L/mol), thể tích H₂ là bao nhiêu?",
+    "options": [
+      "1,2395 L",
+      "3,7185 L",
+      "4,958 L",
+      "2,479 L"
+    ],
+    "answer": 3,
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron · Câu 1",
+    "explanation": "Mg → Mg²⁺ + 2e; 2H⁺ + 2e → H₂. n(Mg) = 2,4/24 = 0,1 mol, nên n(H₂) = 0,1 mol và V(H₂) = 0,1 × 24,79 = 2,479 L.",
+    "hint": "Tính n(Mg) từ 2,4 g, dựa vào tỉ lệ n(Mg) : n(H₂) = 1 : 1 rồi dùng thể tích mol 24,79 L/mol.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "case-5",
+    "prompt": "Cân bằng Fe₃O₄ + HNO₃ → Fe(NO₃)₃ + NO + H₂O. Tổng hệ số nguyên tối giản là bao nhiêu?",
+    "options": [
+      "55",
+      "47",
+      "45",
+      "48"
+    ],
+    "answer": 0,
+    "level": 4,
+    "topic": "tong-hop",
+    "source": "Bài test 3 · Câu 16; 4.5 Ôn tập chương 4",
+    "explanation": "Phương trình cân bằng: 3Fe₃O₄ + 28HNO₃ → 9Fe(NO₃)₃ + NO + 14H₂O. Tổng hệ số: 3 + 28 + 9 + 1 + 14 = 55.",
+    "hint": "Trong Fe₃O₄ có một Fe(II) và hai Fe(III). Mỗi đơn vị Fe₃O₄ nhường 1e; N(+5) trong nitrate nhận 3e để tạo NO.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "forge-1",
+    "prompt": "Khi đốt than cốc để tạo nhiệt trong lò: C + O₂ → CO₂. Chất oxi hóa là chất nào?",
+    "options": [
+      "C",
+      "O₂",
+      "CO₂",
+      "C và O₂ đều là chất oxi hóa"
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "phan-ung",
+    "source": "4.2 Phản ứng oxi hóa – khử; 4.5 Ôn tập · biên soạn theo ứng dụng luyện kim",
+    "explanation": "O trong O₂ từ số oxi hóa 0 giảm xuống −2 trong CO₂, vì vậy O₂ nhận electron và là chất oxi hóa. C từ 0 tăng lên +4, đóng vai trò chất khử.",
+    "hint": "Chất oxi hóa là chất nhận electron, nguyên tố có số oxi hóa giảm.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "forge-2",
+    "prompt": "Trong lò luyện kim có phản ứng CO₂ + C → 2CO. Số oxi hóa của carbon trong CO là bao nhiêu?",
+    "options": [
+      "0",
+      "+2",
+      "+4",
+      "−2"
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 Số oxi hóa; 4.3 Cân bằng phản ứng · biên soạn theo lò luyện kim",
+    "explanation": "Trong CO, oxygen có số oxi hóa −2. Phân tử trung hòa điện nên x + (−2) = 0, suy ra số oxi hóa của C là +2.",
+    "hint": "Trong CO, O có số oxi hóa −2; tổng số oxi hóa bằng 0.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "forge-3",
+    "prompt": "Khử quặng hematite: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Chất khử trong phản ứng là chất nào?",
+    "options": [
+      "Fe₂O₃",
+      "CO",
+      "Fe",
+      "CO₂"
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.3 Cân bằng phản ứng; 4.5 Ôn tập · ứng dụng Fe₂O₃/CO",
+    "explanation": "C trong CO có số oxi hóa +2 tăng lên +4 trong CO₂ nên CO nhường electron và là chất khử. Fe trong Fe₂O₃ từ +3 giảm xuống 0 nên Fe₂O₃ là chất oxi hóa.",
+    "hint": "Hãy theo dõi số oxi hóa của C trong CO và CO₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "forge-4",
+    "prompt": "Cân bằng Fe₃O₄ + CO → Fe + CO₂ theo hệ số nguyên tối giản. Hệ số của CO là bao nhiêu?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 Cân bằng oxi hóa – khử; 4.5 Ôn tập · biên soạn lại",
+    "explanation": "Phương trình cân bằng: Fe₃O₄ + 4CO → 3Fe + 4CO₂. Có 3 nguyên tử Fe; 4 nguyên tử O thuộc Fe₃O₄ chuyển sang 4CO₂, nên cần 4CO.",
+    "hint": "Cân bằng Fe trước, rồi cân bằng C và O.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "forge-5",
+    "prompt": "Khử hoàn toàn 16,0 g Fe₂O₃ và 23,2 g Fe₃O₄ bằng CO, tạo CO₂. Thể tích CO đã phản ứng ở đkc (Vₘ = 24,79 L/mol; Fe = 56, O = 16) là bao nhiêu?",
+    "options": [
+      "14,874 L",
+      "17,353 L",
+      "19,832 L",
+      "22,311 L"
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 Bảo toàn electron; 4.5 Ôn tập · bài toán ứng dụng luyện kim biên soạn bổ sung",
+    "explanation": "n(Fe₂O₃) = 16/160 = 0,10 mol; n(Fe₃O₄) = 23,2/232 = 0,10 mol. Khi khử hoàn toàn, một mol Fe₂O₃ nhận 6 mol electron, một mol Fe₃O₄ nhận 8 mol electron. Tổng electron nhận = 0,10×6 + 0,10×8 = 1,40 mol. CO: C(+2) → C(+4) + 2e, nên n(CO) = 1,40/2 = 0,70 mol; V(CO) = 0,70×24,79 = 17,353 L.",
+    "hint": "Tính tổng mol electron Fe trong mỗi oxit nhận khi về Fe⁰: 6e/mol Fe₂O₃, 8e/mol Fe₃O₄. Mỗi mol CO nhường 2 mol electron.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "race-1",
+    "prompt": "Ở vạch xuất phát: Số oxi hóa của Fe trong đơn chất Fe là bao nhiêu?",
+    "options": [
+      "0",
+      "+2",
+      "+3",
+      "−2"
+    ],
+    "answer": 0,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 – Số oxi hóa, quy tắc đơn chất; câu hỏi biên soạn theo trò chơi",
+    "explanation": "Nguyên tử trong đơn chất luôn có số oxi hóa bằng 0. Vì vậy Fe trong đơn chất Fe có số oxi hóa 0.",
+    "hint": "Đơn chất gồm một nguyên tố hóa học; nhớ quy tắc số oxi hóa.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "race-2",
+    "prompt": "Tăng tốc: Trong phản ứng Fe + CuSO₄ → FeSO₄ + Cu, chất khử là chất nào?",
+    "options": [
+      "CuSO₄",
+      "Fe",
+      "FeSO₄",
+      "Cu"
+    ],
+    "answer": 1,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.0 – Bài test số 1, câu 14; 4.2 – Chất oxi hóa và chất khử; biên soạn theo trò chơi",
+    "explanation": "Fe từ số oxi hóa 0 lên +2, nhường 2 electron nên Fe là chất khử. Ion Cu²⁺ nhận 2 electron tạo Cu.",
+    "hint": "Chất khử nhường electron, có số oxi hóa tăng.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "race-3",
+    "prompt": "Đổi làn: Cl₂ + 2NaBr → 2NaCl + Br₂. Chất nào đã bị oxi hóa?",
+    "options": [
+      "Cl₂",
+      "NaCl",
+      "NaBr",
+      "Br₂"
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.5 – Ôn tập chương 4, câu 16; biên soạn rút gọn",
+    "explanation": "Br⁻ trong NaBr tăng số oxi hóa từ −1 lên 0 trong Br₂, nên NaBr chứa chất bị oxi hóa; Cl₂ nhận electron và bị khử.",
+    "hint": "Xét Br trong NaBr (−1) và Br₂ (0).",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "race-4",
+    "prompt": "Cua gấp: Fe₂O₃ + CO → Fe + CO₂. Tổng các hệ số nguyên tối giản sau cân bằng là bao nhiêu?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 – Cân bằng phản ứng oxi hóa – khử; 4.5 – Ôn tập; biên soạn bài vận dụng",
+    "explanation": "Phương trình đúng: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Tổng hệ số = 1 + 3 + 2 + 3 = 9.",
+    "hint": "Đặt hệ số 2 trước Fe và hệ số 3 trước CO, CO₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "race-5",
+    "prompt": "Về đích: Khử hoàn toàn 16,0 g Fe₂O₃ và 23,2 g Fe₃O₄ bằng CO, thu được Fe và CO₂. Thể tích CO cần dùng ở đkc (Vₘ = 24,79 L/mol) là bao nhiêu?",
+    "options": [
+      "12,395 L",
+      "17,353 L",
+      "19,832 L",
+      "22,311 L"
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 – Phương pháp bảo toàn electron; 4.5 – Ôn tập; bài toán vận dụng cao biên soạn bổ sung",
+    "explanation": "n(Fe₂O₃) = 16,0/160 = 0,10 mol; n(Fe₃O₄) = 23,2/232 = 0,10 mol. CO cần: 3×0,10 + 4×0,10 = 0,70 mol. V(CO) = 0,70×24,79 = 17,353 L. Có thể giải tương đương bằng bảo toàn electron: 0,10×6 + 0,10×8 = 1,40 mol e; một mol CO nhường 2 mol e.",
+    "hint": "Fe₂O₃ cần 3CO và Fe₃O₄ cần 4CO cho mỗi mol oxit; dùng 24,79 L/mol.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "lab-1",
+    "prompt": "Khóa 01 – Số oxi hóa của S trong ion SO₄²⁻ là bao nhiêu?",
+    "options": [
+      "+4",
+      "+6",
+      "−2",
+      "0"
+    ],
+    "answer": 1,
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "source": "4.1 – Số oxi hóa; 4.5 – Ôn tập chương 4 (câu hỏi biên soạn cho game số 5)",
+    "explanation": "Trong SO₄²⁻, gọi số oxi hóa của S là x. Ta có x + 4×(−2) = −2, suy ra x = +6.",
+    "hint": "Tổng số oxi hóa trong ion đa nguyên tử bằng điện tích của ion.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "lab-2",
+    "prompt": "Khóa 02 – Quá trình Fe²⁺ → Fe³⁺ + e⁻ thuộc loại nào?",
+    "options": [
+      "Quá trình oxi hóa",
+      "Quá trình khử",
+      "Phản ứng trung hòa",
+      "Không có sự thay đổi số oxi hóa"
+    ],
+    "answer": 0,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.2 – Chất oxi hóa, chất khử; Bài test số 2 (biên soạn cho game số 5)",
+    "explanation": "Fe²⁺ nhường một electron thành Fe³⁺; số oxi hóa tăng từ +2 lên +3, đó là quá trình oxi hóa.",
+    "hint": "Nhường electron ứng với số oxi hóa tăng.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "lab-3",
+    "prompt": "Khóa 03 – Trong phản ứng Fe₂O₃ + 3CO → 2Fe + 3CO₂, chất khử là chất nào?",
+    "options": [
+      "Fe₂O₃",
+      "Fe",
+      "CO",
+      "CO₂"
+    ],
+    "answer": 2,
+    "level": 2,
+    "topic": "phan-ung",
+    "source": "4.2 – Chất khử, chất oxi hóa; 4.3 – Cân bằng phản ứng (biên soạn cho game số 5)",
+    "explanation": "C trong CO có số oxi hóa +2, tăng lên +4 trong CO₂ nên CO nhường electron và là chất khử. Fe(+3) trong Fe₂O₃ nhận electron tạo Fe(0).",
+    "hint": "So sánh số oxi hóa của C trước và sau phản ứng.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "lab-4",
+    "prompt": "Khóa 04 – Cân bằng Cu + HNO₃ (đặc) → Cu(NO₃)₂ + NO₂ + H₂O. Tổng hệ số nguyên tối giản bằng bao nhiêu?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "level": 3,
+    "topic": "can-bang",
+    "source": "4.3 – Cân bằng phản ứng; Phần 5 – Tổng hệ số (biên soạn cho game số 5)",
+    "explanation": "Cu + 4HNO₃ (đặc) → Cu(NO₃)₂ + 2NO₂ + 2H₂O. Tổng hệ số = 1 + 4 + 1 + 2 + 2 = 10. Cu nhường 2e và hai N(+5) nhận tổng 2e.",
+    "hint": "Một Cu nhường 2e; mỗi N chuyển từ +5 xuống +4 nhận 1e.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  },
+  {
+    "id": "lab-5",
+    "prompt": "Khóa 05 – Khử hoàn toàn 16,0 g Fe₂O₃ và 11,6 g Fe₃O₄ bằng CO thành Fe, CO₂. Tính V(CO) ở đkc, Vₘ = 24,79 L/mol.",
+    "options": [
+      "9,916 L",
+      "12,395 L",
+      "14,874 L",
+      "17,353 L"
+    ],
+    "answer": 1,
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "source": "4.4 – Phương pháp bảo toàn electron; 4.5 – Ôn tập chương 4 (bài tổng hợp biên soạn mới)",
+    "explanation": "n(Fe₂O₃)=16/160=0,10 mol; n(Fe₃O₄)=11,6/232=0,05 mol. Mỗi mol Fe₂O₃ cần 3 mol CO, mỗi mol Fe₃O₄ cần 4 mol CO. n(CO)=0,10×3+0,05×4=0,50 mol. V=0,50×24,79=12,395 L. Có thể kiểm tra bằng bảo toàn electron: tổng e nhận = 0,10×6 + 0,05×8 = 1,00 mol e; CO nhường 2e/mol nên n(CO)=0,50 mol.",
+    "hint": "Dùng Fe₂O₃ + 3CO → 2Fe + 3CO₂ và Fe₃O₄ + 4CO → 3Fe + 4CO₂.",
+    "verified": true,
+    "active": true,
+    "kind": "mcq"
+  }
+]
