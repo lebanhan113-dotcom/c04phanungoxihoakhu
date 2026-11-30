@@ -1,0 +1,514 @@
+[
+  {
+    "id": "tf-01",
+    "prompt": "Số oxi hóa trong đơn chất và hợp chất",
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Trong đơn chất Fe, số oxi hóa của Fe là 0.",
+        "answer": true,
+        "explanation": "Nguyên tố trong đơn chất có số oxi hóa bằng 0."
+      },
+      {
+        "text": "Trong H₂O, hydrogen thường có số oxi hóa −1.",
+        "answer": false,
+        "explanation": "Trong H₂O, H có số oxi hóa +1."
+      },
+      {
+        "text": "Trong NaCl, Na có số oxi hóa +1.",
+        "answer": true,
+        "explanation": "Na thuộc kim loại kiềm, thường có số oxi hóa +1."
+      },
+      {
+        "text": "Tổng số oxi hóa của mọi nguyên tử trong phân tử trung hòa bằng +1.",
+        "answer": false,
+        "explanation": "Tổng số oxi hóa trong phân tử trung hòa bằng 0."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-02",
+    "prompt": "Ngoại lệ về số oxi hóa H và O",
+    "level": 1,
+    "topic": "so-oxi-hoa",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Trong CaH₂, H có số oxi hóa −1.",
+        "answer": true,
+        "explanation": "Hydride của kim loại có H số oxi hóa −1."
+      },
+      {
+        "text": "Trong H₂O₂, O có số oxi hóa −1.",
+        "answer": true,
+        "explanation": "Peroxide H₂O₂ có oxygen số oxi hóa −1."
+      },
+      {
+        "text": "Trong OF₂, O có số oxi hóa −2.",
+        "answer": false,
+        "explanation": "F luôn −1 trong hợp chất, do đó O có số oxi hóa +2."
+      },
+      {
+        "text": "Trong O₂, O có số oxi hóa bằng +2.",
+        "answer": false,
+        "explanation": "O₂ là đơn chất nên O có số oxi hóa 0."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-03",
+    "prompt": "Khái niệm chất oxi hóa và chất khử",
+    "level": 1,
+    "topic": "phan-ung",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Chất khử là chất nhường electron.",
+        "answer": true,
+        "explanation": "Chất khử nhường electron và bị oxi hóa."
+      },
+      {
+        "text": "Chất oxi hóa là chất nhận electron.",
+        "answer": true,
+        "explanation": "Chất oxi hóa nhận electron và bị khử."
+      },
+      {
+        "text": "Trong quá trình oxi hóa, số oxi hóa của nguyên tố giảm.",
+        "answer": false,
+        "explanation": "Quá trình oxi hóa làm tăng số oxi hóa."
+      },
+      {
+        "text": "Một phản ứng oxi hóa – khử diễn ra đồng thời quá trình oxi hóa và khử.",
+        "answer": true,
+        "explanation": "Electron nhường và nhận được bảo toàn."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-04",
+    "prompt": "Phản ứng đơn giản trong đời sống",
+    "level": 1,
+    "topic": "phan-ung",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Trong C + O₂ → CO₂, C là chất khử.",
+        "answer": true,
+        "explanation": "Carbon từ 0 lên +4, nhường electron."
+      },
+      {
+        "text": "Trong C + O₂ → CO₂, O₂ bị oxi hóa.",
+        "answer": false,
+        "explanation": "Oxygen từ 0 xuống −2, bị khử."
+      },
+      {
+        "text": "Sự han gỉ sắt trong không khí ẩm có liên quan phản ứng oxi hóa – khử.",
+        "answer": true,
+        "explanation": "Sắt bị oxi hóa; oxy trong không khí tham gia quá trình khử."
+      },
+      {
+        "text": "Mọi phản ứng phân hủy đều là phản ứng oxi hóa – khử.",
+        "answer": false,
+        "explanation": "Chỉ phản ứng phân hủy có thay đổi số oxi hóa mới là phản ứng oxi hóa – khử."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-05",
+    "prompt": "Số oxi hóa trong ion đa nguyên tử",
+    "level": 2,
+    "topic": "so-oxi-hoa",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Trong ion SO₄²⁻, S có số oxi hóa +6.",
+        "answer": true,
+        "explanation": "x + 4(−2) = −2 suy ra x = +6."
+      },
+      {
+        "text": "Tổng số oxi hóa trong SO₄²⁻ bằng 0.",
+        "answer": false,
+        "explanation": "Tổng số oxi hóa bằng điện tích ion, là −2."
+      },
+      {
+        "text": "Trong NO₃⁻, N có số oxi hóa +5.",
+        "answer": true,
+        "explanation": "x + 3(−2) = −1 suy ra x = +5."
+      },
+      {
+        "text": "Trong NH₄⁺, N có số oxi hóa +3.",
+        "answer": false,
+        "explanation": "x + 4(+1) = +1 nên N có số oxi hóa −3."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-06",
+    "prompt": "Xác định chất khử qua phản ứng thế",
+    "level": 2,
+    "topic": "phan-ung",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Trong Fe + CuSO₄ → FeSO₄ + Cu, Fe nhường 2 electron mỗi nguyên tử.",
+        "answer": true,
+        "explanation": "Fe từ 0 lên +2."
+      },
+      {
+        "text": "Cu²⁺ nhận 2 electron để tạo Cu.",
+        "answer": true,
+        "explanation": "Cu²⁺ + 2e → Cu."
+      },
+      {
+        "text": "Trong phản ứng đó Fe là chất oxi hóa.",
+        "answer": false,
+        "explanation": "Fe là chất khử vì nhường electron."
+      },
+      {
+        "text": "Số oxi hóa của S trong SO₄²⁻ thay đổi trong phản ứng trên.",
+        "answer": false,
+        "explanation": "Sulfur giữ số oxi hóa +6 ở hai vế."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-07",
+    "prompt": "Phản ứng chlorine và bromide",
+    "level": 2,
+    "topic": "phan-ung",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Cl₂ + 2NaBr → 2NaCl + Br₂ là phản ứng oxi hóa – khử.",
+        "answer": true,
+        "explanation": "Cl từ 0 xuống −1 và Br từ −1 lên 0."
+      },
+      {
+        "text": "Cl₂ là chất khử vì bị khử.",
+        "answer": false,
+        "explanation": "Cl₂ là chất oxi hóa vì nhận electron và bị khử."
+      },
+      {
+        "text": "Ion Br⁻ bị oxi hóa.",
+        "answer": true,
+        "explanation": "Br⁻ nhường e tạo Br₂."
+      },
+      {
+        "text": "Na⁺ là nguyên tố có số oxi hóa thay đổi.",
+        "answer": false,
+        "explanation": "Na luôn +1 trong cả NaBr và NaCl."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-08",
+    "prompt": "Đối chiếu oxi hóa – khử và phản ứng khác",
+    "level": 2,
+    "topic": "phan-ung",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Phản ứng FeS + 2HCl → FeCl₂ + H₂S không làm đổi số oxi hóa.",
+        "answer": true,
+        "explanation": "Fe vẫn +2, S vẫn −2, H +1 và Cl −1."
+      },
+      {
+        "text": "Phản ứng 2H₂ + O₂ → 2H₂O là oxi hóa – khử.",
+        "answer": true,
+        "explanation": "H: 0 → +1; O: 0 → −2."
+      },
+      {
+        "text": "Phản ứng trung hòa HCl + NaOH → NaCl + H₂O luôn thuộc oxi hóa – khử.",
+        "answer": false,
+        "explanation": "Trong phản ứng này không có sự thay đổi số oxi hóa."
+      },
+      {
+        "text": "Phản ứng oxi hóa – khử bắt buộc phải có khí O₂.",
+        "answer": false,
+        "explanation": "Không bắt buộc có O₂, ví dụ Fe + CuSO₄."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-09",
+    "prompt": "Cân bằng phản ứng Fe₂O₃ với CO",
+    "level": 3,
+    "topic": "can-bang",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂ đã cân bằng.",
+        "answer": true,
+        "explanation": "Hai vế bảo toàn Fe, C và O."
+      },
+      {
+        "text": "Tổng hệ số tối giản của phản ứng trên là 9.",
+        "answer": true,
+        "explanation": "Tổng = 1 + 3 + 2 + 3 = 9."
+      },
+      {
+        "text": "Trong phản ứng, CO là chất oxi hóa.",
+        "answer": false,
+        "explanation": "C trong CO từ +2 lên +4 nên CO là chất khử."
+      },
+      {
+        "text": "Mỗi công thức Fe₂O₃ nhận tổng 6 electron khi chuyển thành 2Fe.",
+        "answer": true,
+        "explanation": "Mỗi Fe³⁺ nhận 3e, có 2 Fe nên nhận 6e."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-10",
+    "prompt": "Thí nghiệm magnesium phản ứng với acid",
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "0,10 mol Mg phản ứng hết với H₂SO₄ loãng dư tạo 0,10 mol H₂.",
+        "answer": true,
+        "explanation": "Mg + H₂SO₄ → MgSO₄ + H₂ tỉ lệ 1:1."
+      },
+      {
+        "text": "Trong phản ứng đó Mg nhường tổng 0,20 mol electron.",
+        "answer": true,
+        "explanation": "Mg → Mg²⁺ + 2e; 0,10 × 2 = 0,20 mol electron."
+      },
+      {
+        "text": "Thể tích H₂ ở đkc (24,79 L/mol) là 2,479 L.",
+        "answer": true,
+        "explanation": "V = 0,10 × 24,79 = 2,479 L."
+      },
+      {
+        "text": "Số mol Mg²⁺ tạo thành là 0,20 mol.",
+        "answer": false,
+        "explanation": "0,10 mol Mg tạo 0,10 mol Mg²⁺."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-11",
+    "prompt": "Đốt cháy methane",
+    "level": 3,
+    "topic": "can-bang",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "CH₄ + 2O₂ → CO₂ + 2H₂O là phương trình cân bằng.",
+        "answer": true,
+        "explanation": "C:1, H:4, O:4 ở cả hai vế."
+      },
+      {
+        "text": "Trong CH₄, C có số oxi hóa +4.",
+        "answer": false,
+        "explanation": "H +1 nên C có số oxi hóa −4."
+      },
+      {
+        "text": "Carbon từ −4 lên +4, nhường 8 electron trên một nguyên tử.",
+        "answer": true,
+        "explanation": "Sự tăng số oxi hóa là 8."
+      },
+      {
+        "text": "Oxygen phân tử đóng vai trò chất khử.",
+        "answer": false,
+        "explanation": "O₂ nhận electron nên là chất oxi hóa."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-12",
+    "prompt": "Bài toán khử Fe₂O₃ định lượng",
+    "level": 3,
+    "topic": "bao-toan-electron",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Khử 0,10 mol Fe₂O₃ hoàn toàn cần 0,30 mol CO.",
+        "answer": true,
+        "explanation": "Tỉ lệ Fe₂O₃ : CO = 1 : 3."
+      },
+      {
+        "text": "Số mol Fe tạo ra là 0,20 mol.",
+        "answer": true,
+        "explanation": "0,10 mol Fe₂O₃ chứa 0,20 mol Fe."
+      },
+      {
+        "text": "Khối lượng Fe tạo ra là 5,6 g (Fe = 56).",
+        "answer": false,
+        "explanation": "m(Fe) = 0,20 × 56 = 11,2 g."
+      },
+      {
+        "text": "Số mol CO₂ sinh ra là 0,30 mol.",
+        "answer": true,
+        "explanation": "Tỉ lệ CO và CO₂ là 1:1."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-13",
+    "prompt": "Khử Fe₃O₄ bằng CO",
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Fe₃O₄ + 4CO → 3Fe + 4CO₂ đã cân bằng.",
+        "answer": true,
+        "explanation": "Bảo toàn Fe, C, O."
+      },
+      {
+        "text": "0,05 mol Fe₃O₄ cần 0,20 mol CO để khử hoàn toàn.",
+        "answer": true,
+        "explanation": "0,05 × 4 = 0,20 mol CO."
+      },
+      {
+        "text": "0,05 mol Fe₃O₄ tạo 8,4 g Fe (Fe = 56).",
+        "answer": true,
+        "explanation": "nFe = 3 × 0,05 = 0,15 mol; m = 8,4 g."
+      },
+      {
+        "text": "0,05 mol Fe₃O₄ nhận 0,20 mol electron khi bị khử hoàn toàn.",
+        "answer": false,
+        "explanation": "Mỗi Fe₃O₄ nhận 8e; 0,05 mol nhận 0,40 mol e."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-14",
+    "prompt": "Phản ứng nitric acid với copper",
+    "level": 4,
+    "topic": "can-bang",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Cu + 4HNO₃(đặc) → Cu(NO₃)₂ + 2NO₂ + 2H₂O đã cân bằng.",
+        "answer": true,
+        "explanation": "Bảo toàn Cu, N, H, O."
+      },
+      {
+        "text": "Cu nhường 2 electron cho mỗi nguyên tử.",
+        "answer": true,
+        "explanation": "Cu 0 → +2."
+      },
+      {
+        "text": "Nitrogen tạo NO₂ giảm số oxi hóa từ +5 xuống +2.",
+        "answer": false,
+        "explanation": "Trong NO₂, N +4 nên giảm từ +5 xuống +4."
+      },
+      {
+        "text": "Trong 4 phân tử HNO₃ của phương trình, có 2 phân tử tạo NO₂.",
+        "answer": true,
+        "explanation": "Hai nguyên tử N nhận electron để thành 2NO₂; hai N còn lại vào muối."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-15",
+    "prompt": "Thuốc tím oxi hóa Fe²⁺ trong acid",
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Trong môi trường acid, MnO₄⁻ bị khử thành Mn²⁺, nhận 5e.",
+        "answer": true,
+        "explanation": "Mn +7 → +2, nhận 5e."
+      },
+      {
+        "text": "Một mol MnO₄⁻ có thể oxi hóa 5 mol Fe²⁺ thành Fe³⁺ trong môi trường acid.",
+        "answer": true,
+        "explanation": "5Fe²⁺ → 5Fe³⁺ + 5e."
+      },
+      {
+        "text": "0,02 mol MnO₄⁻ tương ứng 0,01 mol Fe²⁺ bị oxi hóa.",
+        "answer": false,
+        "explanation": "0,02 × 5 = 0,10 mol Fe²⁺."
+      },
+      {
+        "text": "Phản ứng oxi hóa Fe²⁺ thành Fe³⁺ là quá trình nhận electron.",
+        "answer": false,
+        "explanation": "Fe²⁺ nhường 1e tạo Fe³⁺."
+      }
+    ],
+    "verified": true,
+    "active": true
+  },
+  {
+    "id": "tf-16",
+    "prompt": "Bài toán tổng hợp CO và hai oxit sắt",
+    "level": 4,
+    "topic": "bao-toan-electron",
+    "kind": "tf",
+    "source": "Bài tập đúng/sai biên soạn từ Chuyên đề 4 và đối chiếu quy tắc, PTHH trong tài liệu",
+    "statements": [
+      {
+        "text": "Khử 0,10 mol Fe₂O₃ và 0,05 mol Fe₃O₄ cần 0,50 mol CO.",
+        "answer": true,
+        "explanation": "nCO = 3(0,10) + 4(0,05) = 0,50 mol."
+      },
+      {
+        "text": "Tổng số mol Fe tạo ra là 0,35 mol.",
+        "answer": true,
+        "explanation": "nFe = 2(0,10) + 3(0,05) = 0,35 mol."
+      },
+      {
+        "text": "Tổng electron CO nhường là 0,50 mol electron.",
+        "answer": false,
+        "explanation": "Mỗi CO nhường 2e nên 0,50 mol CO nhường 1,00 mol e."
+      },
+      {
+        "text": "Thể tích CO ở đkc (24,79 L/mol) bằng 12,395 L.",
+        "answer": true,
+        "explanation": "V = 0,50 × 24,79 = 12,395 L."
+      }
+    ],
+    "verified": true,
+    "active": true
+  }
+]

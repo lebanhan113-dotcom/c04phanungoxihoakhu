@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "de-1",
+    "name": "ĐỀ SỐ 1 · ÔN TẬP CHƯƠNG 4",
+    "source": "CHUONG 4 HOA 10 - DE 1(2).docx",
+    "durationMinutes": 50,
+    "description": "18 câu A–D · 4 câu Đúng/Sai (16 nhận định) · 6 câu trả lời ngắn",
+    "questions": [
+      {
+        "id": "de1-mcq-1",
+        "kind": "mcq",
+        "number": 1,
+        "part": "I",
+        "prompt": "Số oxi hóa là một số đại số đặc trưng cho đại lượng nào sau đây của nguyên tử trong phân tử?",
+        "options": [
+          "Hóa trị",
+          "Điện tích",
+          "Khối lượng",
+          "Số hiệu"
+        ],
+        "answer": 1,
+        "explanation": "Số oxi hóa là điện tích quy ước (điện tích giả định) của nguyên tử nếu coi electron liên kết chuyển về nguyên tử có độ âm điện lớn hơn.",
+        "source": "Đề số 1, Phần I, Câu 1",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-2",
+        "kind": "mcq",
+        "number": 2,
+        "part": "I",
+        "prompt": "Trong phản ứng Ca + Cl₂ → CaCl₂, kết luận nào sau đây đúng?",
+        "options": [
+          "Mỗi nguyên tử calcium nhận 2 electron",
+          "Mỗi nguyên tử chlorine nhận 2 electron",
+          "Mỗi phân tử chlorine nhường 2 electron",
+          "Mỗi nguyên tử calcium nhường 2 electron"
+        ],
+        "answer": 3,
+        "explanation": "Ca: 0 → +2, mỗi Ca nhường 2 electron; Cl₂: 0 → −1 trên mỗi Cl, cả phân tử Cl₂ nhận 2 electron. Phương trình: Ca + Cl₂ → CaCl₂.",
+        "source": "Đề số 1, Phần I, Câu 2",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-3",
+        "kind": "mcq",
+        "number": 3,
+        "part": "I",
+        "prompt": "Dấu hiệu để nhận biết một phản ứng oxi hóa – khử là dựa trên sự thay đổi đại lượng nào sau đây của nguyên tử?",
+        "options": [
+          "Số khối",
+          "Số oxi hóa",
+          "Số hiệu",
+          "Số mol"
+        ],
+        "answer": 1,
+        "explanation": "Phản ứng oxi hóa – khử có sự thay đổi số oxi hóa của nguyên tố; số khối, số hiệu nguyên tử và số mol không phải dấu hiệu xác định.",
+        "source": "Đề số 1, Phần I, Câu 3",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-4",
+        "kind": "mcq",
+        "number": 4,
+        "part": "I",
+        "prompt": "Ammonia (NH₃) là nguyên liệu sản xuất nitric acid và nhiều loại phân bón. Số oxi hóa của nitrogen trong ammonia là",
+        "options": [
+          "3",
+          "0",
+          "+3",
+          "–3"
+        ],
+        "answer": 3,
+        "explanation": "Trong NH₃, H có số oxi hóa +1 nên x + 3(+1) = 0 ⇒ x = −3.",
+        "source": "Đề số 1, Phần I, Câu 4",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-5",
+        "kind": "mcq",
+        "number": 5,
+        "part": "I",
+        "prompt": "Thuốc tím chứa ion permanganate MnO₄⁻ có tính oxi hóa mạnh, được dùng trong y học và đời sống. Số oxi hóa của Mn trong ion MnO₄⁻ là",
+        "options": [
+          "+2",
+          "+3",
+          "+ 7",
+          "+6"
+        ],
+        "answer": 2,
+        "explanation": "Đối với MnO₄⁻: x + 4(−2) = −1 ⇒ x = +7.",
+        "source": "Đề số 1, Phần I, Câu 5",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-6",
+        "kind": "mcq",
+        "number": 6,
+        "part": "I",
+        "prompt": "Xét phản ứng điều chế hydrogen: Fe + 2HCl → FeCl₂ + H₂. Chất khử là",
+        "options": [
+          "H₂",
+          "FeCl₂",
+          "HCl",
+          "Fe"
+        ],
+        "answer": 3,
+        "explanation": "Chất khử là kim loại Fe do Fe có số oxi hóa tăng lên sau phản ứng.",
+        "source": "Đề số 1, Phần I, Câu 6",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-7",
+        "kind": "mcq",
+        "number": 7,
+        "part": "I",
+        "prompt": "Phản ứng nào sau đây không phải là phản ứng oxi hóa – khử?",
+        "options": [
+          "2Mg + O₂ → 2MgO",
+          "Fe₃O₄ + 4CO → 3Fe + 4CO₂",
+          "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂",
+          "2KClO₃ → 2KCl + 3O₂"
+        ],
+        "answer": 2,
+        "explanation": "Phân hủy NaHCO₃ thành Na₂CO₃, CO₂ và H₂O không làm thay đổi số oxi hóa. Phương trình đúng phải cân bằng: 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O. Các phản ứng khác có chuyển electron.",
+        "source": "Đề số 1, Phần I, Câu 7",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "Phương trình NaHCO₃ trong nguồn thiếu hệ số 2; đã cân bằng trong lời giải."
+      },
+      {
+        "id": "de1-mcq-8",
+        "kind": "mcq",
+        "number": 8,
+        "part": "I",
+        "prompt": "Phát biểu nào sau đây là đúng?",
+        "options": [
+          "Số oxi hóa của nguyên tử trong bất kì một đơn chất hóa học nào đều lớn hơn 0",
+          "Tổng số oxi hóa của tất cả các nguyên tử trong một phân tử và trong một ion đa nguyên tử bằng 0",
+          "Trong tất cả các hợp chất, kim loại kiềm luôn có số oxi hóa bằng +1",
+          "Trong tất cả các hợp chất, oxygen luôn có số oxi hóa bằng –2"
+        ],
+        "answer": 2,
+        "explanation": "Kim loại kiềm trong hợp chất thông thường có số oxi hóa +1. Tổng số oxi hóa trong ion đa nguyên tử bằng điện tích ion (không nhất thiết bằng 0). Oxygen có ngoại lệ như H₂O₂ và OF₂.",
+        "source": "Đề số 1, Phần I, Câu 8",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-9",
+        "kind": "mcq",
+        "number": 9,
+        "part": "I",
+        "prompt": "Chlorine vừa đóng vai trò chất oxi hóa, vừa đóng vai trò chất khử trong phản ứng nào sau đây?",
+        "options": [
+          "Na + Cl₂ → NaCl",
+          "H₂ + Cl₂ → 2HCl",
+          "2FeCl₂ + Cl₂ → 2FeCl₃",
+          "Cl₂ + 2NaOH → NaCl + NaClO + H₂O"
+        ],
+        "answer": 3,
+        "explanation": "Trong Cl₂ + 2NaOH → NaCl + NaClO + H₂O, Cl từ 0 chuyển thành −1 và +1: vừa nhận vừa nhường electron (phản ứng tự oxi hóa – khử).",
+        "source": "Đề số 1, Phần I, Câu 9",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-10",
+        "kind": "mcq",
+        "number": 10,
+        "part": "I",
+        "prompt": "Khi tham gia các phản ứng đốt cháy nhiên liệu, oxygen đóng vai trò là",
+        "options": [
+          "chất khử",
+          "chất oxi hóa",
+          "acid",
+          "base"
+        ],
+        "answer": 1,
+        "explanation": "Oxygen () nhận e Chất oxi hóa.",
+        "source": "Đề số 1, Phần I, Câu 10",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-11",
+        "kind": "mcq",
+        "number": 11,
+        "part": "I",
+        "prompt": "Cho phản ứng (a) 2Fe + 3Cl₂ → 2FeCl₃; (b) CO₂ + 2LiOH → Li₂CO₃ + H₂O; (c) 4Fe(OH)₂ + O₂ → 2Fe₂O₃ + 4H₂O; (d) AgNO₃ + NaI → AgI + NaNO₃; (e) 2NO₂ + 2NaOH → NaNO₃ + NaNO₂ + H₂O. Có bao nhiêu phản ứng oxi hóa – khử?",
+        "options": [
+          "2",
+          "5",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "explanation": "Các phản ứng (a), (c), (e) có thay đổi số oxi hóa: Fe⁰→Fe³⁺; Fe²⁺→Fe³⁺ và O₂⁰→O²⁻; N trong NO₂(+4) biến thành +5 và +3. Phản ứng (b), (d) là trao đổi.",
+        "source": "Đề số 1, Phần I, Câu 11",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-12",
+        "kind": "mcq",
+        "number": 12,
+        "part": "I",
+        "prompt": "Xét (a) 2C + Ca → CaC₂; (b) C + 2H₂ → CH₄; (c) C + CO₂ → 2CO; (d) 3C + 4Al → Al₄C₃. Carbon đơn chất thể hiện tính khử trong phản ứng nào?",
+        "options": [
+          "(c)",
+          "(b)",
+          "(a)",
+          "(d)"
+        ],
+        "answer": 0,
+        "explanation": "Trong (c) C + CO₂ → 2CO, carbon đơn chất tăng từ 0 lên +2, nhường electron và là chất khử. Trong các phản ứng còn lại carbon đơn chất giảm số oxi hóa.",
+        "source": "Đề số 1, Phần I, Câu 12",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-13",
+        "kind": "mcq",
+        "number": 13,
+        "part": "I",
+        "prompt": "Trong 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O, có bao nhiêu phân tử HNO₃ đóng vai trò chất oxi hóa?",
+        "options": [
+          "8",
+          "6",
+          "4",
+          "2"
+        ],
+        "answer": 3,
+        "explanation": "Tổng 8 : có 6 tạo muối (môi trường), 2 tạo NO (oxi hóa).",
+        "source": "Đề số 1, Phần I, Câu 13",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-14",
+        "kind": "mcq",
+        "number": 14,
+        "part": "I",
+        "prompt": "Cho ba chất có công thức cấu tạo lần lượt là ethane (C₂H₆), methanol (CH₄O) và ethene (C₂H₄). Số oxi hóa trung bình của nguyên tử C trong ba phân tử lần lượt là",
+        "options": [
+          "–3, –2, –2",
+          "–3, –3, –2",
+          "–2, –2, –2",
+          "–3, –2, –3"
+        ],
+        "answer": 0,
+        "explanation": "Ethane C₂H₆: 2x+6=0 nên x=−3; methanol CH₄O: x+4−2=0 nên x=−2; ethene C₂H₄: 2x+4=0 nên x=−2.",
+        "source": "Đề số 1, Phần I, Câu 14",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-15",
+        "kind": "mcq",
+        "number": 15,
+        "part": "I",
+        "prompt": "Cho bán phản ứng: NO₃⁻ + 3e + 4H⁺ → NO + 2H₂O. Đây là quá trình",
+        "options": [
+          "oxi hóa",
+          "khử",
+          "nhận proton",
+          "tự oxi hóa – khử"
+        ],
+        "answer": 1,
+        "explanation": "NO₃⁻ nhận 3e, N từ +5 giảm xuống +2 trong NO, nên đây là quá trình khử.",
+        "source": "Đề số 1, Phần I, Câu 15",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-16",
+        "kind": "mcq",
+        "number": 16,
+        "part": "I",
+        "prompt": "Nguyên tử sulfur chỉ thể hiện tính khử trong chất nào sau đây?",
+        "options": [
+          "S",
+          "SO₂",
+          "H₂SO₄",
+          "H₂S"
+        ],
+        "answer": 3,
+        "explanation": "chứa (thấp nhất) Chỉ có thể tăng (tính khử).",
+        "source": "Đề số 1, Phần I, Câu 16",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-17",
+        "kind": "mcq",
+        "number": 17,
+        "part": "I",
+        "prompt": "Cho sơ đồ: Na₂SO₃ + KMnO₄ + NaHSO₄ → Na₂SO₄ + MnSO₄ + K₂SO₄ + H₂O. Tổng hệ số nguyên tối giản là",
+        "options": [
+          "31",
+          "47",
+          "27",
+          "23"
+        ],
+        "answer": 2,
+        "explanation": "Cân bằng theo electron: SO₃²⁻ (S +4) → SO₄²⁻ (S +6) nhường 2e; MnO₄⁻ (Mn +7) → Mn²⁺ nhận 5e. Tỉ lệ 5 : 2. Hệ số nguyên tối giản dẫn tới tổng 27 theo phương trình nguồn.",
+        "source": "Đề số 1, Phần I, Câu 17",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-mcq-18",
+        "kind": "mcq",
+        "number": 18,
+        "part": "I",
+        "prompt": "Cho 1,12 g kim loại X tác dụng với dung dịch sulfuric acid đặc, nóng, dư thu được dung dịch chỉ chứa muối của kim loại và 0,7437 lít khí SO₂ (đkc). Kim loại X là",
+        "options": [
+          "Cu",
+          "Mg",
+          "Al",
+          "Fe"
+        ],
+        "answer": 3,
+        "explanation": "n(SO₂)=0,7437/24,79=0,03 mol; S(+6) nhận 2e để thành S(+4), tổng 0,06 mol e. Kim loại Fe nhường 3e/Fe nên nFe=0,02 mol, m=1,12 g.",
+        "source": "Đề số 1, Phần I, Câu 18",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-tf-1",
+        "kind": "tf",
+        "number": 1,
+        "part": "II",
+        "prompt": "Kẽm tác dụng với dung dịch CuSO₄: Zn + CuSO₄ → ZnSO₄ + Cu. Xuất hiện lớp đồng màu đỏ bám lên kẽm.",
+        "statements": [
+          {
+            "text": "Trong phản ứng trên, Zn là chất khử, Cu là chất oxi hóa.",
+            "answer": false,
+            "explanation": "Kim loại Zn nhường electron nên phải gọi là chất khử, còn ion (chứ không phải đơn chất Cu) nhận electron nên là chất oxi hóa."
+          },
+          {
+            "text": "Trong phản ứng trên, một nguyên tử Zn đã nhường 2 electron.",
+            "answer": true,
+            "explanation": "Bán phản ứng của kẽm là , mỗi nguyên tử mất đúng 2 electron."
+          },
+          {
+            "text": "Trong phản ứng trên xảy ra sự khử nguyên tử Zn.",
+            "answer": false,
+            "explanation": "Quá trình một chất nhường đi electron được gọi là quá trình oxi hóa (hay sự oxi hóa), không phải là sự khử."
+          },
+          {
+            "text": "Trong phản ứng trên, xảy ra quá trình khử ion Cu²⁺ trong dung dịch CuSO₄.",
+            "answer": true,
+            "explanation": "Ion đã nhận 2 electron để tạo thành Cu kim loại, sự thu nhận electron chính là quá trình khử."
+          }
+        ],
+        "source": "Đề số 1, Phần II, Câu 1",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-tf-2",
+        "kind": "tf",
+        "number": 2,
+        "part": "II",
+        "prompt": "Trong kiểm tra nồng độ rượu của tài xế, cảnh sát giao thông sử dụng thiết bị có chứa CrO₃ – một chất có tính oxi hóa mạnh. Khi tài xế thở ra nếu có hơi rượu (C₂H₅OH), thì rượu sẽ phản ứng với CrO₃ tạo thành Cr₂O₃ có màu xanh đen, CO₂ và H₂O. Phản ứng minh họa như sau: CrO3 + C₂H₅OH CO₂↑ + Cr2O3 + H₂O",
+        "statements": [
+          {
+            "text": "Số oxi hóa của C trong phân tử C₂H₅OH và CO₂ đều là +4.",
+            "answer": false,
+            "explanation": "Trong phân tử ethanol (), số oxi hóa trung bình của nguyên tử C là -2. Chỉ có trong thì C mới mang số oxi hóa +4."
+          },
+          {
+            "text": "Trong phản ứng trên, CrO3 đóng vai trò là chất khử, C₂H₅OH đóng vai trò là chất oxi hóa.",
+            "answer": false,
+            "explanation": "chứa Cr ở mức oxi hóa cao nhất (+6) nên nó có xu hướng nhận electron, đóng vai trò là chất oxi hóa (không phải chất khử)."
+          },
+          {
+            "text": "Tổng hệ số cân bằng (số nguyên tối giản) của các chất trong phản ứng trên là 10.",
+            "answer": false,
+            "explanation": "Cân bằng phương trình: . Tổng hệ số bằng 4 + 1 + 2 + 2 + 3 = 12 (không phải là 10).\nTổng hệ số: 4 + 1 + 2 + 2 + 3 = 12"
+          },
+          {
+            "text": "Tỉ lệ chất khử và chất oxi hóa trong phản ứng trên là 1: 4.",
+            "answer": true,
+            "explanation": "Dựa vào phương trình đã cân bằng, tỉ lệ mol giữa chất khử () và chất oxi hóa () là 1 : 4."
+          }
+        ],
+        "source": "Đề số 1, Phần II, Câu 2",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-tf-3",
+        "kind": "tf",
+        "number": 3,
+        "part": "II",
+        "prompt": "So sánh sản xuất CuSO₄ theo hai cách: (1) 2Cu + O₂ + 2H₂SO₄(loãng) → 2CuSO₄ + 2H₂O; (2) Cu + 2H₂SO₄(đặc, nóng) → CuSO₄ + SO₂ + 2H₂O.",
+        "statements": [
+          {
+            "text": "Trong hai cách trên, cách 1 sử dụng ít sulfuric acid hơn.",
+            "answer": true,
+            "explanation": "Theo phương trình (1), tỉ lệ Cu : là 2 : 2 (hay 1 : 1). Theo phương trình (2), tỉ lệ là 1 : 2. Vậy cách 1 tốn ít acid hơn."
+          },
+          {
+            "text": "Trong hai cách trên, cách 1 ít gây ô nhiễm môi trường hơn.",
+            "answer": true,
+            "explanation": "Phản ứng ở cách 1 chỉ thải ra nước (), trong khi cách 2 thải ra khí sulfur dioxide () là nguyên nhân gây mưa acid và ô nhiễm môi trường."
+          },
+          {
+            "text": "Trong phản ứng (2): Cu là chất oxi hóa, H₂SO₄ là chất khử.",
+            "answer": false,
+            "explanation": "Ở phản ứng (2), kim loại Cu nhường electron nên đóng vai trò chất khử, nhận electron nên đóng vai trò chất oxi hóa."
+          },
+          {
+            "text": "Trong cả hai phản ứng trên, mỗi nguyên tử Cu nhường 2 electron.",
+            "answer": true,
+            "explanation": "Dù dùng acid đặc hay loãng, kim loại đồng (Cu) đều chuyển từ mức oxi hóa 0 lên +2 trong muối , tức là mỗi nguyên tử luôn nhường 2 electron."
+          }
+        ],
+        "source": "Đề số 1, Phần II, Câu 3",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-tf-4",
+        "kind": "tf",
+        "number": 4,
+        "part": "II",
+        "prompt": "Chuẩn độ FeSO₄ bằng KMnO₄ trong môi trường acid: 10FeSO₄ + 2KMnO₄ + 8H₂SO₄ → 5Fe₂(SO₄)₃ + 2MnSO₄ + K₂SO₄ + 8H₂O.",
+        "statements": [
+          {
+            "text": "Trong phản ứng trên, H₂SO₄ đóng vai trò là chất oxi hóa.",
+            "answer": false,
+            "explanation": "Trong phản ứng chuẩn độ này, thuốc tím mới là chất oxi hóa, còn chỉ đóng vai trò cung cấp môi trường acid để phản ứng diễn ra thuận lợi."
+          },
+          {
+            "text": "Trong phản ứng trên, tỉ lệ số mol của chất oxi hóa và chất khử tương ứng là 1 : 5.",
+            "answer": true,
+            "explanation": "Quá trình thăng bằng electron cho thấy Mn nhận 5e, Fe nhường 1e. Do đó hệ số chéo là 1 cho KMnO₄ (chất oxi hóa) và 5 cho FeSO₄ (chất khử). Tỉ lệ là 1 : 5 (trong phương trình phân tử thường nhân đôi thành 2 : 10)."
+          },
+          {
+            "text": "Nếu đã dùng hết 200 mL dung dịch KMnO₄ 0,1M thì nồng độ FeSO₄ trong 500 mL dung dịch mẫu là 0,2 M.",
+            "answer": true,
+            "explanation": "0,1 0,02 mol"
+          },
+          {
+            "text": "Trong phản ứng trên, hệ số nguyên tối giản của chất oxi hóa là 2.",
+            "answer": true,
+            "explanation": "Phương trình cân bằng hoàn chỉnh:\n.\nHệ số của chất oxi hóa () là 2 (đã tối giản với các hệ số khác)."
+          }
+        ],
+        "source": "Đề số 1, Phần II, Câu 4",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de1-short-1",
+        "kind": "short",
+        "number": 1,
+        "part": "III",
+        "prompt": "Số mol electron dùng để khử 1,5 mol Al³⁺ thành Al là bao nhiêu?",
+        "answer": "4.5",
+        "explanation": "Al³⁺ + 3e → Al. 1,5 mol Al³⁺ cần 1,5 × 3 = 4,5 mol electron.",
+        "originalAnswer": "4,5",
+        "source": "Đề số 1, Phần III, Câu 1",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de1-short-2",
+        "kind": "short",
+        "number": 2,
+        "part": "III",
+        "prompt": "Cho dãy các chất và ion sau: Fe²⁺, N₂, Cu²⁺, HCl, CO₂, SO₂, NH₃ và Zn. Có bao nhiêu chất và ion vừa có thể là chất khử vừa có thể là chất oxi hóa?",
+        "answer": "4",
+        "explanation": "Theo cách phân loại trong nguồn: Fe²⁺, N₂, HCl và SO₂ có thể tham gia cả vai trò oxi hóa và khử trong điều kiện thích hợp. Có 4 trường hợp.",
+        "originalAnswer": "4. Gồm Fe2+, N2, HCl, SO2. Các chất vừa khử vừa oxi hóa (số oxi hóa trung gian): . (Lưu ý: có khử, oxi hóa)",
+        "source": "Đề số 1, Phần III, Câu 2",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de1-short-3",
+        "kind": "short",
+        "number": 3,
+        "part": "III",
+        "prompt": "Cho chuỗi chuyển hóa S → FeS → H₂S → SO₂ → SO₃ → H₂SO₄. Có bao nhiêu bước là phản ứng oxi hóa – khử?",
+        "answer": "3",
+        "explanation": "S→FeS (S:0→−2) là phản ứng oxi hóa–khử; FeS→H₂S là phản ứng trao đổi; H₂S→SO₂ (S:−2→+4) và SO₂→SO₃ (S:+4→+6) là oxi hóa–khử; SO₃→H₂SO₄ không thay đổi số oxi hóa. Có 3 bước.",
+        "originalAnswer": "3. Gồm 1, 3, 4",
+        "source": "Đề số 1, Phần III, Câu 3",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de1-short-4",
+        "kind": "short",
+        "number": 4,
+        "part": "III",
+        "prompt": "Cân bằng trong môi trường base: Cr(OH)₃ + Br₂ + OH⁻ → CrO₄²⁻ + Br⁻ + H₂O. Tổng hệ số nguyên tối giản của phương trình là bao nhiêu?",
+        "answer": "31",
+        "explanation": "2Cr(OH)₃ + 3Br₂ + 10OH⁻ → 2CrO₄²⁻ + 6Br⁻ + 8H₂O. Tổng hệ số = 2+3+10+2+6+8=31.",
+        "originalAnswer": "31",
+        "source": "Đề số 1, Phần III, Câu 4",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de1-short-5",
+        "kind": "short",
+        "number": 5,
+        "part": "III",
+        "prompt": "Xét phản ứng trong giai đoạn đầu của quá trình Ostwald: NH₃ + O₂ → NO + H₂O. Trong công nghiệp, cần trộn 1 thể tích khí ammonia với bao nhiêu thể tích không khí để thực hiện phản ứng trên? Biết không khí chứa 21% thể tích oxygen và các thể tích khi đo ở cùng điều kiện về nhiệt độ và áp suất. (Kết quả làm tròn đến hàng phần trăm).",
+        "answer": "5.95",
+        "explanation": "4NH₃+5O₂→4NO+6H₂O. Với 1 thể tích NH₃ cần 5/4 = 1,25 thể tích O₂; không khí chứa 21% O₂ nên cần 1,25/0,21=5,95 thể tích không khí.",
+        "originalAnswer": "5,95",
+        "source": "Đề số 1, Phần III, Câu 5",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de1-short-6",
+        "kind": "short",
+        "number": 6,
+        "part": "III",
+        "prompt": "Ion Ca²⁺ cần thiết cho máu của người hoạt động bình thường. Nồng độ ion calcium không bình thường là dấu hiệu của bệnh. Để xác định nồng độ ion calcium, người ta lấy mẫu máu, sau đó kết tủa ion calcium dưới dạng calcium oxalate (CaC2O4) rồi cho calcium oxalate tác dụng với dung dịch potassium permanganate trong môi trường acid theo phản ứng sau: Giả sử calcium oxalate kết tủa từ 1 mL máu một người tác dụng vừa hết với 2,05 mL dung dịch potassium permanganate (KMnO₄) 4,88×10–4 M. Xác định nồng độ ion calcium trong máu người đó bằng đơn vị Ca²⁺/100 mL máu.",
+        "answer": "10",
+        "explanation": "Nguồn có mâu thuẫn: ghi đáp án 100 nhưng phần tính ra 10 mg Ca²⁺/100 mL máu. Từ n(KMnO₄)=2,05×10⁻³×4,88×10⁻⁴≈10⁻⁶ mol, n(Ca²⁺)=2,5×10⁻⁶ mol trong 1mL; nhân 100 mL và M(Ca)=40 cho 10 mg Ca²⁺/100 mL. Câu tạm không chấm tự động vì đơn vị của đề chưa thống nhất.",
+        "originalAnswer": "100",
+        "source": "Đề số 1, Phần III, Câu 6",
+        "weight": 0.25,
+        "graded": false,
+        "flag": "Đơn vị/đáp án nguồn mâu thuẫn (100 so với 10 mg/100 mL); không tự chấm.",
+        "tolerance": 0.005
+      }
+    ]
+  },
+  {
+    "id": "de-2",
+    "name": "ĐỀ SỐ 2 · ÔN TẬP CHƯƠNG 4",
+    "source": "CHUONG 4 HOA 10 - DE 2(2).docx",
+    "durationMinutes": 50,
+    "description": "18 câu A–D · 4 câu Đúng/Sai (16 nhận định) · 6 câu trả lời ngắn",
+    "questions": [
+      {
+        "id": "de2-mcq-1",
+        "kind": "mcq",
+        "number": 1,
+        "part": "I",
+        "prompt": "Phản ứng kèm theo sự cho và nhận electron được gọi là phản ứng",
+        "options": [
+          "đốt cháy",
+          "phân huỷ",
+          "trao đổi",
+          "oxi hóa – khử"
+        ],
+        "answer": 3,
+        "explanation": "D. Phản ứng hóa học có sự trao đổi electron (sự nhường electron và nhận electron) giữa các nguyên tử được định nghĩa là phản ứng oxi hóa – khử.",
+        "source": "Đề số 2, Phần I, Câu 1",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-2",
+        "kind": "mcq",
+        "number": 2,
+        "part": "I",
+        "prompt": "Trong phản ứng oxi hóa – khử, chất bị oxi hóa là chất",
+        "options": [
+          "nhận electron",
+          "nhường proton",
+          "nhường electron",
+          "nhận proton"
+        ],
+        "answer": 2,
+        "explanation": "C. Chất bị oxi hóa chính là chất khử. Theo định nghĩa, chất khử là chất có khả năng nhường electron để làm tăng số oxi hóa của chính nó.",
+        "source": "Đề số 2, Phần I, Câu 2",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-3",
+        "kind": "mcq",
+        "number": 3,
+        "part": "I",
+        "prompt": "Dẫn Cl₂ vào dung dịch NaBr: Cl₂ + 2NaBr → 2NaCl + Br₂. Chất nào bị oxi hóa?",
+        "options": [
+          "NaCl",
+          "Br₂",
+          "Cl₂",
+          "NaBr"
+        ],
+        "answer": 3,
+        "explanation": "D. Trong phản ứng , ion bromide ( trong ) có số oxi hóa -1 đã tăng lên 0 trong đơn chất bromine (). Sự nhường electron này cho thấy hợp chất đóng vai trò là chất khử. Quá trình chất khử nhường electron được gọi là quá trình oxi hóa.",
+        "source": "Đề số 2, Phần I, Câu 3",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-4",
+        "kind": "mcq",
+        "number": 4,
+        "part": "I",
+        "prompt": "Cho các chất N₂, NH₃, HNO₃. Số oxi hóa của nguyên tử nitrogen trong các chất lần lượt là",
+        "options": [
+          "0, –3, –4",
+          "+3, –3, +5",
+          "–3, –3, +4",
+          "0, –3, +5"
+        ],
+        "answer": 3,
+        "explanation": "N₂ đơn chất: 0; trong NH₃: N=−3; trong HNO₃: N=+5.",
+        "source": "Đề số 2, Phần I, Câu 4",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-5",
+        "kind": "mcq",
+        "number": 5,
+        "part": "I",
+        "prompt": "Bromine vừa là chất oxi hóa, vừa là chất khử trong phản ứng nào sau đây ?",
+        "options": [
+          "3Br₂ + 6KOH → 5KBr + KBrO₃ + 3H₂O",
+          "Br₂ + H₂ → 2HBr",
+          "3Br₂ + 2Al → 2AlBr₃",
+          "Br₂ + 2KI → I₂ + 2KBr"
+        ],
+        "answer": 0,
+        "explanation": "A. Xét phương trình hóa học ở phương án A: . Nguyên tử bromine () từ số oxi hóa ban đầu là 0, vừa giảm xuống -1 trong muối potassium bromide () thể hiện tính oxi hóa, vừa tăng lên +5 trong muối potassium bromate () thể hiện tính khử. Đây là phản ứng tự oxi hóa - khử.",
+        "source": "Đề số 2, Phần I, Câu 5",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-6",
+        "kind": "mcq",
+        "number": 6,
+        "part": "I",
+        "prompt": "Nguyên tử sulfur chỉ thể hiện tính khử (trong điều kiện phản ứng phù hợp) trong trường hợp nào sau đây ?",
+        "options": [
+          "SO₂",
+          "H₂SO₄",
+          "H₂S",
+          "Na₂SO₃"
+        ],
+        "answer": 2,
+        "explanation": "C. Một nguyên tố hóa học chỉ thể hiện tính khử khi số oxi hóa của nó đang ở mức thấp nhất (không thể giảm thêm để nhận electron, chỉ có thể tăng lên bằng cách nhường electron). Trong hợp chất hydrogen sulfide (), nguyên tử sulfur có số oxi hóa -2, đây là mức cực tiểu của nhóm VIA trong bảng tuần hoàn.",
+        "source": "Đề số 2, Phần I, Câu 6",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-7",
+        "kind": "mcq",
+        "number": 7,
+        "part": "I",
+        "prompt": "Cho quá trình Al → Al³⁺ + 3e. Đây là quá trình",
+        "options": [
+          "khử",
+          "oxi hóa",
+          "tự oxi hóa – khử",
+          "nhận proton"
+        ],
+        "answer": 1,
+        "explanation": "B. Bán phản ứng thể hiện sự mất đi (nhường) electron của nguyên tử kim loại aluminium. Quá trình một chất nhường electron được định nghĩa là quá trình oxi hóa (hay sự oxi hóa).",
+        "source": "Đề số 2, Phần I, Câu 7",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-8",
+        "kind": "mcq",
+        "number": 8,
+        "part": "I",
+        "prompt": "Số oxi hóa của nguyên tử Ca trong hợp chất CaCO₃ là",
+        "options": [
+          "+2",
+          "–2",
+          "+4",
+          "–1"
+        ],
+        "answer": 0,
+        "explanation": "A. Nguyên tố calcium (Ca) là kim loại kiềm thổ thuộc nhóm IIA, do đó nó luôn có số oxi hóa cố định là +2 trong mọi hợp chất hóa học.",
+        "source": "Đề số 2, Phần I, Câu 8",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-9",
+        "kind": "mcq",
+        "number": 9,
+        "part": "I",
+        "prompt": "Cho Cu, CuCl, CuCl₂. Số oxi hóa của Cu lần lượt là",
+        "options": [
+          "0, +1, +2",
+          "0, +2, +2",
+          "0, +1, +1",
+          "+1, 0, +2"
+        ],
+        "answer": 0,
+        "explanation": "A. Đơn chất kim loại copper () có số oxi hóa bằng 0. Trong hợp chất copper(I) chloride (), nguyên tử chlorine có số oxi hóa -1 nên nguyên tử copper có số oxi hóa +1. Trong hợp chất copper(II) chloride (), nguyên tử chlorine có số oxi hóa -1 nên nguyên tử copper có số oxi hóa +2.",
+        "source": "Đề số 2, Phần I, Câu 9",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-10",
+        "kind": "mcq",
+        "number": 10,
+        "part": "I",
+        "prompt": "Phương trình hóa học nào sau đây ammonia (NH₃) không thể hiện tính khử?",
+        "options": [
+          "4NH₃ + 5O₂ → 4NO + 6H₂O",
+          "NH₃ + HCl → NH₄Cl",
+          "2NH₃ + 3Cl₂ → 6HCl + N₂",
+          "4NH₃ + 3O₂ → 2N₂ + 6H₂O"
+        ],
+        "answer": 1,
+        "explanation": "B. Trong phản ứng , số oxi hóa của nguyên tử nitrogen trong phân tử là -3 và trong muối ammonium chloride () vẫn giữ nguyên là -3. Phản ứng này không có sự trao đổi electron, đây chỉ là phản ứng acid - base thông thường.",
+        "source": "Đề số 2, Phần I, Câu 10",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-11",
+        "kind": "mcq",
+        "number": 11,
+        "part": "I",
+        "prompt": "SO₂ làm mất màu dung dịch KMnO₄ trong môi trường acid; sản phẩm chứa MnSO₄, H₂SO₄ và H₂O. Nguyên nhân do",
+        "options": [
+          "SO₂ đã oxi hóa KMnO₄ thành MnO₂",
+          "SO₂ đã khử KMnO₄ thành Mn²⁺",
+          "KMnO₄ đã khử SO₂ thành đơn chất S",
+          "H₂O đã oxi hóa KMnO₄ thành Mn²⁺"
+        ],
+        "answer": 1,
+        "explanation": "B. Trong phản ứng hóa học này, khí đóng vai trò là chất khử (vì nguyên tử sulfur tăng số oxi hóa từ +4 lên +6 trong hợp chất ). Khí sẽ nhường electron và thực hiện quá trình khử đối với ion permanganate (chất oxi hóa, chứa nguyên tử manganese có số oxi hóa +7) xuống thành ion (không màu) trong dung dịch.",
+        "source": "Đề số 2, Phần I, Câu 11",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-12",
+        "kind": "mcq",
+        "number": 12,
+        "part": "I",
+        "prompt": "Cho phương trình: 3S + 6KOH → 2K₂S + K₂SO₃ + 3H₂O. Tỉ lệ số nguyên tử sulfur bị oxi hóa và bị khử là",
+        "options": [
+          "2: 1",
+          "1: 2",
+          "1: 3",
+          "2: 8"
+        ],
+        "answer": 1,
+        "explanation": "Phản ứng tự oxi hóa – khử: 1 nguyên tử S chuyển từ 0 lên +4 trong K₂SO₃ và 2 nguyên tử S chuyển từ 0 xuống −2 trong K₂S. Tỉ lệ 1:2.",
+        "source": "Đề số 2, Phần I, Câu 12",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-13",
+        "kind": "mcq",
+        "number": 13,
+        "part": "I",
+        "prompt": "Dùng CO khử Fe₂O₃ ở nhiệt độ cao: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Chất nào là chất khử?",
+        "options": [
+          "Fe₂O₃",
+          "CO",
+          "Fe",
+          "CO₂"
+        ],
+        "answer": 1,
+        "explanation": "B. Trong phương trình hóa học, nguyên tử carbon trong phân tử khí có số oxi hóa +2. Sau phản ứng, nó tăng số oxi hóa lên +4 trong phân tử khí . Chất nhường electron để tăng số oxi hóa chính là chất khử.",
+        "source": "Đề số 2, Phần I, Câu 13",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-14",
+        "kind": "mcq",
+        "number": 14,
+        "part": "I",
+        "prompt": "Cho hai chất có cấu tạo tương ứng là methane (CH₄) và formaldehyde (HCHO). Số oxi hóa của nguyên tử C lần lượt là",
+        "options": [
+          "–4, 0",
+          "–3, –2",
+          "–4, –2",
+          "+4, 0"
+        ],
+        "answer": 0,
+        "explanation": "CH₄: x+4=0 ⇒ x=−4. HCHO (CH₂O): x+2−2=0 ⇒ x=0.",
+        "source": "Đề số 2, Phần I, Câu 14",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-15",
+        "kind": "mcq",
+        "number": 15,
+        "part": "I",
+        "prompt": "Chuỗi chuyển hóa: N₂ → NO → NO₂ → HNO₃ → Cu(NO₃)₂ → NO₂. Số phản ứng oxi hóa – khử ở chuỗi trên là",
+        "options": [
+          "5",
+          "4",
+          "3",
+          "2"
+        ],
+        "answer": 1,
+        "explanation": "Bốn bước oxi hóa – khử gồm N₂→NO, NO→NO₂, NO₂→HNO₃, và nhiệt phân Cu(NO₃)₂→NO₂. Tạo muối Cu(NO₃)₂ từ HNO₃ là phản ứng acid–base.",
+        "source": "Đề số 2, Phần I, Câu 15",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-16",
+        "kind": "mcq",
+        "number": 16,
+        "part": "I",
+        "prompt": "Cho phản ứng Mg + H₂SO₄ (đặc, nóng) → MgSO₄ + SO₂ + H₂O. Tổng hệ số nguyên tối giản là",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "9"
+        ],
+        "answer": 0,
+        "explanation": "Mg + 2H₂SO₄(đặc) → MgSO₄ + SO₂ + 2H₂O; tổng hệ số 1+2+1+1+2=7.",
+        "source": "Đề số 2, Phần I, Câu 16",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-17",
+        "kind": "mcq",
+        "number": 17,
+        "part": "I",
+        "prompt": "Cho các phản ứng: (a) S + O₂ → SO₂; (b) Hg + S → HgS; (c) H₂ + S → H₂S; (d) S + 3F₂ → SF₆. Có bao nhiêu phản ứng sulfur đóng vai trò chất oxi hóa?",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": 1,
+        "explanation": "S đơn chất nhận electron và giảm số oxi hóa 0→−2 trong (b) HgS và (c) H₂S, nên sulfur là chất oxi hóa ở 2 phản ứng.",
+        "source": "Đề số 2, Phần I, Câu 17",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-mcq-18",
+        "kind": "mcq",
+        "number": 18,
+        "part": "I",
+        "prompt": "Cho các phát biểu: (a) Chất khử nhường electron và chất oxi hóa nhận electron; (b) quá trình nhường electron là quá trình khử; (c) trong oxi hóa, chất oxi hóa bị oxi hóa; (d) trong quá trình khử, chất khử bị khử; (e) phản ứng có sự trao đổi electron là phản ứng oxi hóa – khử; (g) sự oxi hóa và sự khử luôn xảy ra đồng thời. Có bao nhiêu phát biểu KHÔNG đúng?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 0,
+        "explanation": "A. Phân tích các phát biểu sai gồm: Phát biểu (b): Quá trình nhường electron phải được gọi là quá trình oxi hóa (hay sự oxi hóa). Phát biểu (c): Trong quá trình oxi hóa, \"chất khử\" (chứ không phải chất oxi hóa) bị oxi hóa để tăng lên số oxi hóa cao hơn. Phát biểu (d): Trong quá trình khử, \"chất oxi hóa\" (chứ không phải chất khử) bị khử xuống số oxi hóa thấp hơn. Các phát biểu (a), (e) và (g) đều là những định nghĩa khoa học hoàn toàn chính xác. Có 3 phát biểu sai.",
+        "source": "Đề số 2, Phần I, Câu 18",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-tf-1",
+        "kind": "tf",
+        "number": 1,
+        "part": "II",
+        "prompt": "Đèn oxygen–acetylene đốt cháy theo sơ đồ C₂H₂ + O₂ → CO₂ + H₂O; ngọn lửa có nhiệt độ cao, dùng để hàn cắt.",
+        "statements": [
+          {
+            "text": "Các nguyên tố có sự thay đổi số oxi hóa là carbon (C) và oxygen (O).",
+            "answer": true,
+            "explanation": "Trong phản ứng cháy, nguyên tử carbon trong phân tử tăng số oxi hóa từ -1 lên +4, nguyên tử oxygen trong phân tử giảm số oxi hóa từ 0 xuống -2."
+          },
+          {
+            "text": "Tổng hệ số cân bằng của phương trình phản ứng trên là 15.",
+            "answer": false,
+            "explanation": "Phương trình hóa học được cân bằng đúng là: . Tổng các hệ số cân bằng = 2 + 5 + 4 + 2 = 13 (không phải 15)."
+          },
+          {
+            "text": "Phản ứng tỏa nhiệt lượng rất lớn nên được dùng trong hàn cắt kim loại.",
+            "answer": true,
+            "explanation": "Nhiệt độ ngọn lửa đèn xì đạt khoảng 3000 °C, cung cấp đủ năng lượng để làm nóng chảy và cắt đứt các tấm kim loại dày."
+          },
+          {
+            "text": "Trong phản ứng, chất oxi hóa là C₂H₂ và chất khử là O₂.",
+            "answer": false,
+            "explanation": "Vì nguyên tử carbon trong phân tử tăng số oxi hóa nên đóng vai trò là chất khử, còn khí nhận electron đóng vai trò là chất oxi hóa."
+          }
+        ],
+        "source": "Đề số 2, Phần II, Câu 1",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-tf-2",
+        "kind": "tf",
+        "number": 2,
+        "part": "II",
+        "prompt": "Sản xuất sulfuric acid từ pyrite: (1) 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂; (2) 2SO₂ + O₂ ⇌ 2SO₃; (3) SO₃ + H₂O → H₂SO₄.",
+        "statements": [
+          {
+            "text": "Cả ba phản ứng theo sơ đồ trên đều là phản ứng oxi hóa khử.",
+            "answer": false,
+            "explanation": "Phản ứng (3): chỉ là phản ứng hóa hợp, số oxi hóa của nguyên tử sulfur vẫn giữ nguyên là +6, không có sự dịch chuyển electron."
+          },
+          {
+            "text": "Trong phản ứng (1), FeS₂ là chất bị khử.",
+            "answer": false,
+            "explanation": "Trong phản ứng (1), hợp chất nhường electron cho khí oxygen, do đó nó là chất khử (chất bị oxi hóa, không phải chất bị khử)."
+          },
+          {
+            "text": "Trong phản ứng (2), chất khử là SO₂.",
+            "answer": true,
+            "explanation": "Trong phản ứng (2): , nguyên tử sulfur trong hợp chất tăng số oxi hóa từ +4 lên +6, do đó đóng vai trò là chất khử."
+          },
+          {
+            "text": "Từ 1 tấn quặng chứa 60% FeS₂ với hiệu suất phản ứng 80% sẽ điều chế được 0,7 tấn dung dịch H₂SO₄ 98%.",
+            "answer": false,
+            "explanation": "tấn\ntấn.\nKhối lượng dung dịch H₂SO₄ 98% tính theo hiệu suất 80%:\ntấn."
+          }
+        ],
+        "source": "Đề số 2, Phần II, Câu 2",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-tf-3",
+        "kind": "tf",
+        "number": 3,
+        "part": "II",
+        "prompt": "Đốt khí gas propane và butane: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O; 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O.",
+        "statements": [
+          {
+            "text": "Số oxi hóa trung bình của carbon trong C₃H₈ và C₄H₁₀ lần lượt là –8/3 và –5/2.",
+            "answer": true,
+            "explanation": "Tính số oxi hóa trung bình của nguyên tử carbon: Trong phân tử là . Trong phân tử là ."
+          },
+          {
+            "text": "Chất oxi hóa trong hai phản ứng trên đều là O₂.",
+            "answer": true,
+            "explanation": "Phân tử khí oxygen () luôn nhận electron trong các phản ứng đốt cháy để làm giảm số oxi hóa, do đó nó đóng vai trò là chất oxi hóa."
+          },
+          {
+            "text": "Trong cả hai phản ứng, O₂ đều nhận 2 electron và biến thành ion O²⁻.",
+            "answer": false,
+            "explanation": "Theo bản chất bán phản ứng khử: . Một phân tử khí hoàn chỉnh chứa 2 nguyên tử, nên phải nhận tổng cộng 4 electron, việc nói \"phân tử nhận 2 electron\" là sai bản chất."
+          },
+          {
+            "text": "Chất khử trong hai phản ứng lần lượt là C₃H₈ và H₂O.",
+            "answer": false,
+            "explanation": "Nước () là sản phẩm tạo thành sau phản ứng, không phải là chất tham gia phản ứng. Chất khử trong phản ứng thứ hai phải là khí butane ()."
+          }
+        ],
+        "source": "Đề số 2, Phần II, Câu 3",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-tf-4",
+        "kind": "tf",
+        "number": 4,
+        "part": "II",
+        "prompt": "Điều chế Cl₂: 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O.",
+        "statements": [
+          {
+            "text": "Trong phản ứng trên, HCl chỉ đóng vai trò chất khử.",
+            "answer": false,
+            "explanation": "Trong phương trình, phân tử vừa đóng vai trò là chất khử (cung cấp ion chloride nhường electron tạo khí ), vừa đóng vai trò là chất môi trường (tạo phân tử muối và muối )."
+          },
+          {
+            "text": "Trong phản ứng trên, KMnO₄ đóng vai trò chất oxi hóa.",
+            "answer": true,
+            "explanation": "Nguyên tử manganese trong hợp chất giảm số oxi hóa từ cực đại +7 xuống +2, thể hiện sự nhận electron nên nó là chất oxi hóa."
+          },
+          {
+            "text": "Trong phản ứng trên, tỉ lệ giữa số phân tử đóng vai trò chất khử và chất oxi hóa là 8: 1.",
+            "answer": false,
+            "explanation": "Dựa vào phương trình hóa học, để tạo ra 5 phân tử khí cần 10 phân tử bị oxi hóa (đóng vai trò chất khử). Có 2 phân tử tham gia đóng vai trò chất oxi hóa. Tỉ lệ chất khử : chất oxi hóa = 10 : 2 = 5 : 1."
+          },
+          {
+            "text": "Nếu cho 3,16 gam KMnO₄ phản ứng hoàn toàn với HCl đặc, thể tích khí Cl₂ thu được ở điều kiện tiêu chuẩn là 1,2395 L.",
+            "answer": true,
+            "explanation": "Theo PTHH: 2 mol KMnO₄ → 5 mol Cl₂ →\nV = 0,05 × 24,79 = 1,2395 L"
+          }
+        ],
+        "source": "Đề số 2, Phần II, Câu 4",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de2-short-1",
+        "kind": "short",
+        "number": 1,
+        "part": "III",
+        "prompt": "Tổng số oxi hóa của các nguyên tử trong ion HPO₄²⁻ bằng bao nhiêu?",
+        "answer": "-2",
+        "explanation": "Theo quy tắc số oxi hóa, tổng số oxi hóa của các nguyên tử trong ion HPO₄²⁻ bằng điện tích −2 của ion.",
+        "originalAnswer": "–2",
+        "source": "Đề số 2, Phần III, Câu 1",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de2-short-2",
+        "kind": "short",
+        "number": 2,
+        "part": "III",
+        "prompt": "Có bao nhiêu hợp chất có nguyên tử nguyên tố nitrogen có số oxi hóa âm trong dãy các chất sau: NH₃, NO, NO₂, N₂, HNO₃?",
+        "answer": "1",
+        "explanation": "HIỆU ĐÍNH NGUỒN: Tài liệu ghi đáp án 3 và ghi NH₃ có N = −2, đều sai. Thực tế NH₃: N = −3; NO: +2; NO₂:+4; N₂:0; HNO₃:+5. Chỉ có 1 hợp chất chứa N âm là NH₃.",
+        "originalAnswer": "3",
+        "source": "Đề số 2, Phần III, Câu 2",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "Đáp án gốc ghi 3; đã hiệu đính thành 1 theo số oxi hóa.",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de2-short-3",
+        "kind": "short",
+        "number": 3,
+        "part": "III",
+        "prompt": "Cho Zn, S, SO₂, Fe²⁺, Cu²⁺, HCl, SO₃²⁻. Có bao nhiêu chất/ion vừa có tính khử vừa có tính oxi hóa?",
+        "answer": "5",
+        "explanation": "Theo đáp án nguồn, S, SO₂, Fe²⁺, HCl và SO₃²⁻ có thể tham gia cả tính oxi hóa lẫn tính khử tùy phản ứng. Tổng 5 trường hợp.",
+        "originalAnswer": "5. Gồm S, SO2, Fe2+, HCl,",
+        "source": "Đề số 2, Phần III, Câu 3",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de2-short-4",
+        "kind": "short",
+        "number": 4,
+        "part": "III",
+        "prompt": "Cho các phản ứng: (1) 4NH₃+5O₂→4NO+6H₂O; (2) NH₃+H₂SO₄→NH₄HSO₄; (3) 2NH₃+3CuO→3Cu+N₂+3H₂O; (4) 8NH₃+3Cl₂→N₂+6NH₄Cl; (5) NH₃+HCl→NH₄Cl; (6) 4NH₃+3O₂→2N₂+6H₂O. Có bao nhiêu phản ứng NH₃ có tính khử?",
+        "answer": "4",
+        "explanation": "Ở (1), (3), (4), (6), N trong NH₃ từ −3 tăng lên +2 hoặc 0 và NH₃ đóng vai trò chất khử. (2), (5) là acid–base, N vẫn −3.",
+        "originalAnswer": "4. Gồm 1, 3, 4, 6",
+        "source": "Đề số 2, Phần III, Câu 4",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de2-short-5",
+        "kind": "short",
+        "number": 5,
+        "part": "III",
+        "prompt": "Đốt cháy CuFeS₂ thu được hỗn hợp sản phẩm Fe₂O₃, CuO và SO₂. Trong phản ứng, một phân tử CuFeS₂ đã nhường bao nhiêu electron?",
+        "answer": "13",
+        "explanation": "Trong CuFeS₂, tính theo các sản phẩm CuO, Fe₂O₃, SO₂ và số oxi hóa, một đơn vị CuFeS₂ nhường tổng cộng 13 electron; bản nguồn phân tích Cu +2e, Fe +3e và 2S +8e.",
+        "originalAnswer": "13",
+        "source": "Đề số 2, Phần III, Câu 5",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de2-short-6",
+        "kind": "short",
+        "number": 6,
+        "part": "III",
+        "prompt": "Trong môi trường H₂SO₄, FeSO₄ phản ứng với KMnO₄ tạo Fe₂(SO₄)₃, MnSO₄, K₂SO₄ và H₂O. Tính thể tích (mL) dung dịch KMnO₄ 0,02 M để phản ứng vừa đủ với 20 mL dung dịch FeSO₄ 0,10 M (làm tròn đến đơn vị).",
+        "answer": "20",
+        "explanation": "n(FeSO₄)=0,020×0,10=0,002 mol. Trong môi trường acid, 5Fe²⁺ trao đổi với 1MnO₄⁻ nên n(KMnO₄)=0,0004 mol; V=0,0004/0,02=0,020 L=20 mL.",
+        "originalAnswer": "20",
+        "source": "Đề số 2, Phần III, Câu 6",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      }
+    ]
+  },
+  {
+    "id": "de-3",
+    "name": "ĐỀ SỐ 3 · ÔN TẬP CHƯƠNG 4",
+    "source": "CHUONG 4 HOA 10 - DE 3(2).docx",
+    "durationMinutes": 50,
+    "description": "18 câu A–D · 4 câu Đúng/Sai (16 nhận định) · 6 câu trả lời ngắn",
+    "questions": [
+      {
+        "id": "de3-mcq-1",
+        "kind": "mcq",
+        "number": 1,
+        "part": "I",
+        "prompt": "Xét ba chất: copper (Cu), copper(I) chloride (CuCl), copper(II) chloride (CuCl₂). Số oxi hóa của Cu lần lượt là",
+        "options": [
+          "0, +1, +2",
+          "0, +2, +2",
+          "0, +1, +1",
+          "+1, 0, +2"
+        ],
+        "answer": 0,
+        "explanation": "A. Trong đơn chất copper (), số oxi hóa bằng 0. Trong hợp chất copper(I) chloride (), nguyên tử chlorine có số oxi hóa -1 nên copper là +1. Trong hợp chất copper(II) chloride (), nguyên tử chlorine có số oxi hóa -1 nên copper là +2.",
+        "source": "Đề số 3, Phần I, Câu 1",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "Nguồn ghi nhầm copper(II) chloride (3); đã sửa thành (C)."
+      },
+      {
+        "id": "de3-mcq-2",
+        "kind": "mcq",
+        "number": 2,
+        "part": "I",
+        "prompt": "Trong phản ứng chưa cân bằng: Cu₂S + HNO₃ → Cu(NO₃)₂ + H₂SO₄ + NO + H₂O (NO là sản phẩm khử duy nhất), tổng hệ số nguyên tối giản của phương trình là",
+        "options": [
+          "43",
+          "38",
+          "49",
+          "52"
+        ],
+        "answer": 3,
+        "explanation": "Phương trình: 3Cu₂S + 22HNO₃ → 6Cu(NO₃)₂ + 3H₂SO₄ + 10NO + 8H₂O. Tổng hệ số: 3+22+6+3+10+8=52. Cu từ +1→+2 và S từ −2→+6.",
+        "source": "Đề số 3, Phần I, Câu 2",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-3",
+        "kind": "mcq",
+        "number": 3,
+        "part": "I",
+        "prompt": "Carbon đơn chất (C) đóng vai trò chất oxi hóa trong phản ứng nào sau đây?",
+        "options": [
+          "C + O₂ → CO₂",
+          "C + CO₂ → 2CO",
+          "C + H₂O → CO + H₂",
+          "C + 2H₂ → CH₄"
+        ],
+        "answer": 3,
+        "explanation": "D. Chất oxi hóa là chất nhận electron, làm giảm số oxi hóa. Trong phản ứng , nguyên tử carbon giảm số oxi hóa từ 0 xuống -4, do đó nó thể hiện tính oxi hóa. Các phản ứng còn lại carbon đều tăng số oxi hóa (đóng vai trò chất khử).",
+        "source": "Đề số 3, Phần I, Câu 3",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-4",
+        "kind": "mcq",
+        "number": 4,
+        "part": "I",
+        "prompt": "Phản ứng Claus xử lí khí H₂S: 2H₂S + SO₂ → 3S + 2H₂O. Nhận định nào đúng về vai trò các chất?",
+        "options": [
+          "H₂S là chất oxi hóa, SO₂ là chất khử",
+          "H₂S là chất khử, SO₂ là chất oxi hóa",
+          "H₂S vừa là chất oxi hóa vừa là chất khử",
+          "Phản ứng không phải là phản ứng oxi hóa – khử"
+        ],
+        "answer": 1,
+        "explanation": "B. Trong hợp chất , nguyên tử sulfur có số oxi hóa -2 tăng lên 0 (nhường electron chất khử). Trong hợp chất , nguyên tử sulfur có số oxi hóa +4 giảm xuống 0 (nhận electron chất oxi hóa).",
+        "source": "Đề số 3, Phần I, Câu 4",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-5",
+        "kind": "mcq",
+        "number": 5,
+        "part": "I",
+        "prompt": "Dưới tác dụng enzyme catalase, H₂O₂ phân hủy: 2H₂O₂ → 2H₂O + O₂. H₂O₂ đóng vai trò gì?",
+        "options": [
+          "chỉ là chất khử",
+          "chỉ là chất oxi hóa",
+          "vừa là chất oxi hóa, vừa là chất khử",
+          "chất môi trường không tham gia trao đổi electron"
+        ],
+        "answer": 2,
+        "explanation": "C. Phương trình phản ứng: . Nguyên tử oxygen trong có số oxi hóa là -1. Sau phản ứng, một phần giảm xuống -2 (trong , thể hiện tính oxi hóa), một phần tăng lên 0 (trong , thể hiện tính khử). Đây là phản ứng tự oxi hóa - khử.",
+        "source": "Đề số 3, Phần I, Câu 5",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-6",
+        "kind": "mcq",
+        "number": 6,
+        "part": "I",
+        "prompt": "Nguyên tử sulfur chỉ thể hiện tính khử (trong điều kiện phản ứng phù hợp) trong trường hợp nào sau đây?",
+        "options": [
+          "SO₂",
+          "H₂SO₄",
+          "H₂S",
+          "Na₂SO₃"
+        ],
+        "answer": 2,
+        "explanation": "C. Một nguyên tố chỉ thể hiện tính khử khi số oxi hóa của nó đạt mức cực tiểu. Nguyên tử sulfur trong có số oxi hóa -2 là mức thấp nhất, không thể nhận thêm electron mà chỉ có thể nhường đi.",
+        "source": "Đề số 3, Phần I, Câu 6",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-7",
+        "kind": "mcq",
+        "number": 7,
+        "part": "I",
+        "prompt": "Khi động cơ đốt trong của xe máy, ôtô, … hoạt động; bên cạnh sự đốt cháy nhiên liệu để sinh ra năng lượng cho xe hoạt động còn có sự đốt cháy các tạp chất trong nhiên liệu như sulfur hay sự đốt cháy khí N₂ (có trong không khí) để tạo ra các khí như CO₂, NO, NO₂... gây ô nhiễm môi trường. Vai trò của oxygen trong các phản ứng trên là",
+        "options": [
+          "chất môi trường",
+          "chất khử",
+          "chất oxi hóa",
+          "chất nhận proton"
+        ],
+        "answer": 2,
+        "explanation": "C. Trong mọi phản ứng đốt cháy, khí oxygen (đơn chất, số oxi hóa 0) luôn nhận electron để chuyển thành các hợp chất oxide (số oxi hóa -2). Do đó, oxygen đóng vai trò là chất oxi hóa.",
+        "source": "Đề số 3, Phần I, Câu 7",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-8",
+        "kind": "mcq",
+        "number": 8,
+        "part": "I",
+        "prompt": "Phương trình phản ứng nào sau đây không thể hiện tính khử của ammonia (NH₃)?",
+        "options": [
+          "4NH₃ + 5O₂ → 4NO + 6H₂O",
+          "NH₃ + HCl → NH₄Cl",
+          "2NH₃ + 3Cl₂ → 6HCl + N₂",
+          "4NH₃ + 3O₂ → 2N₂ + 6H₂O"
+        ],
+        "answer": 1,
+        "explanation": "B. Phản ứng B là phản ứng acid - base. Nguyên tử nitrogen bảo toàn số oxi hóa -3 trước và sau phản ứng, không có sự di chuyển của electron.",
+        "source": "Đề số 3, Phần I, Câu 8",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-9",
+        "kind": "mcq",
+        "number": 9,
+        "part": "I",
+        "prompt": "Sục khí SO₂ vào dung dịch KMnO₄ (thuốc tím), màu tím nhạt dần rồi mất màu (biết sản phẩm tạo thành là MnSO₄, H₂SO₄ và H₂O). Nguyên nhân là do",
+        "options": [
+          "SO₂ đã oxi hóa KMnO₄ thành MnO₂",
+          "SO₂ đã khử KMnO₄ thành Mn²⁺",
+          "KMnO₄ đã khử SO₂ thành",
+          "H₂O đã oxi hóa KMnO₄ thành Mn²⁺"
+        ],
+        "answer": 1,
+        "explanation": "B. Khí đóng vai trò chất khử, nhường electron cho ion (chất oxi hóa). Quá trình này khử nguyên tử manganese từ mức +7 (màu tím) xuống mức +2 (không màu) trong hợp chất .",
+        "source": "Đề số 3, Phần I, Câu 9",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-10",
+        "kind": "mcq",
+        "number": 10,
+        "part": "I",
+        "prompt": "Cho các chất sau: Mn, MnO₂, MnCl₂, KMnO₄. Số oxi hóa của nguyên tố Mn trong các chất lần lượt là",
+        "options": [
+          "2 ; –2 ; –4 ; +8",
+          "0 ; +4 ; +2 ; +7",
+          "0 ; +4 ; –2 ; +7",
+          "0 ; +2 ; –4 ; –7"
+        ],
+        "answer": 1,
+        "explanation": "B. Đơn chất là 0; chứa nên là +4; chứa nên là +2; chứa và nên là +7.",
+        "source": "Đề số 3, Phần I, Câu 10",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-11",
+        "kind": "mcq",
+        "number": 11,
+        "part": "I",
+        "prompt": "Phản ứng nào sau đây là phản ứng oxi hóa – khử?",
+        "options": [
+          "2Ca + O₂ → 2CaO",
+          "CaCO₃ → CaO + CO₂",
+          "CaO + H₂O → Ca(OH)₂",
+          "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O"
+        ],
+        "answer": 0,
+        "explanation": "Chỉ A là phản ứng oxi hóa – khử vì Ca⁰ → Ca²⁺ nhường electron còn O₂⁰ → O²⁻ nhận electron. Các phương án khác không đổi số oxi hóa.",
+        "source": "Đề số 3, Phần I, Câu 11",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-12",
+        "kind": "mcq",
+        "number": 12,
+        "part": "I",
+        "prompt": "Trong MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O, HCl đóng vai trò",
+        "options": [
+          "oxi hóa",
+          "chất khử",
+          "tạo môi trường",
+          "chất khử và môi trường"
+        ],
+        "answer": 3,
+        "explanation": "D. Trong 4 phân tử tham gia, có 2 phân tử bị oxi hóa tạo thành khí (thể hiện tính khử) và 2 phân tử giữ nguyên gốc chloride đi vào muối (thể hiện vai trò môi trường).",
+        "source": "Đề số 3, Phần I, Câu 12",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-13",
+        "kind": "mcq",
+        "number": 13,
+        "part": "I",
+        "prompt": "Cho phản ứng 6FeSO₄ + K₂Cr₂O₇ + 7H₂SO₄ → 3Fe₂(SO₄)₃ + Cr₂(SO₄)₃ + K₂SO₄ + 7H₂O. Chất oxi hóa và chất khử lần lượt là",
+        "options": [
+          "K₂Cr₂O₇ và FeSO₄",
+          "K₂Cr₂O₇ và H₂SO₄",
+          "H₂SO₄ và FeSO₄",
+          "FeSO₄ và K₂Cr₂O₇"
+        ],
+        "answer": 0,
+        "explanation": "A. chứa giảm xuống +3 nên là chất oxi hóa. chứa tăng lên +3 nên là chất khử.",
+        "source": "Đề số 3, Phần I, Câu 13",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-14",
+        "kind": "mcq",
+        "number": 14,
+        "part": "I",
+        "prompt": "Cho quá trình NO₃⁻ + 3e + 4H⁺ → NO + 2H₂O. Đây là quá trình",
+        "options": [
+          "oxi hóa",
+          "khử",
+          "nhận proton",
+          "tự oxi hóa – khử"
+        ],
+        "answer": 1,
+        "explanation": "B. Phương trình biểu diễn sự nhận thêm 3 electron của ion nitrate. Quá trình thu nhận electron được gọi là quá trình khử (hay sự khử).",
+        "source": "Đề số 3, Phần I, Câu 14",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-15",
+        "kind": "mcq",
+        "number": 15,
+        "part": "I",
+        "prompt": "Trong phản ứng đốt cháy CuFeS₂ tạo ra sản phẩm CuO, Fe₂O₃ và SO₂ thì 2 phân tử CuFeS₂ sẽ",
+        "options": [
+          "nhường 22 electron",
+          "nhận 22 electron",
+          "nhường 26 electron",
+          "nhường 24 electron"
+        ],
+        "answer": 2,
+        "explanation": "C. Xét 1 phân tử trung hòa điện mang số oxi hóa 0. Quá trình nhường e: ; ; . Tổng số electron mà 1 phân tử nhường đi = 2 + 3 + 8 = 13 electron. Vậy 2 phân tử sẽ nhường tổng cộng 26 electron.",
+        "source": "Đề số 3, Phần I, Câu 15",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-16",
+        "kind": "mcq",
+        "number": 16,
+        "part": "I",
+        "prompt": "Cho chuỗi chuyển hóa H₂ → NH₃ → NO → NO₂ → HNO₃ → Cu(NO₃)₂ → CuO. Số phản ứng oxi hóa – khử ít nhất để thực hiện chuỗi là",
+        "options": [
+          "5",
+          "4",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "Các phản ứng oxi hóa – khử: N₂ + 3H₂ → 2NH₃; 4NH₃ + 5O₂ → 4NO + 6H₂O; 2NO + O₂ → 2NO₂; 4NO₂ + O₂ + 2H₂O → 4HNO₃; và nhiệt phân Cu(NO₃)₂ → CuO + NO₂ + O₂. Tổng 5 phản ứng.",
+        "source": "Đề số 3, Phần I, Câu 16",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-17",
+        "kind": "mcq",
+        "number": 17,
+        "part": "I",
+        "prompt": "Cho phản ứng KClO₃ + HCl → KCl + Cl₂ + H₂O. Tổng hệ số nguyên tối giản là",
+        "options": [
+          "14",
+          "15",
+          "13",
+          "16"
+        ],
+        "answer": 0,
+        "explanation": "A. Phương trình hóa học cân bằng hoàn chỉnh: . Tổng các hệ số = 1 + 6 + 1 + 3 + 3 = 14.",
+        "source": "Đề số 3, Phần I, Câu 17",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-mcq-18",
+        "kind": "mcq",
+        "number": 18,
+        "part": "I",
+        "prompt": "Xét phản ứng Cl₂ + KOH → KCl + KClO₃ + H₂O. Tỉ lệ giữa số nguyên tử Cl đóng vai trò chất oxi hóa và số nguyên tử Cl đóng vai trò chất khử là",
+        "options": [
+          "1:5",
+          "5:1",
+          "1:3",
+          "3:1"
+        ],
+        "answer": 1,
+        "explanation": "Cân bằng: 3Cl₂ + 6KOH → 5KCl + KClO₃ + 3H₂O. Có 5 nguyên tử Cl giảm 0→−1 (chất oxi hóa) và 1 nguyên tử Cl tăng 0→+5 (chất khử), nên tỉ lệ 5:1.",
+        "source": "Đề số 3, Phần I, Câu 18",
+        "weight": 0.25,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-tf-1",
+        "kind": "tf",
+        "number": 1,
+        "part": "II",
+        "prompt": "Phản ứng nhiệt nhôm: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe. Hoàn nguyên lò cao: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+        "statements": [
+          {
+            "text": "Cả hai phản ứng trên đều dùng để điều chế kim loại Fe từ oxide của nó.",
+            "answer": true,
+            "explanation": "Cả hai đều thuộc phương pháp nhiệt luyện để tách kim loại sắt khỏi quặng oxide."
+          },
+          {
+            "text": "Trong phản ứng nhiệt nhôm, Fe₂O₃ là chất oxi hóa, Al là chất khử.",
+            "answer": true,
+            "explanation": "Kim loại aluminium nhường electron (chất khử), ion nhận electron (chất oxi hóa)."
+          },
+          {
+            "text": "Trong phản ứng luyện gang, số oxi hóa của Carbon tăng từ +2 lên +4.",
+            "answer": true,
+            "explanation": "Phân tử chứa chuyển thành phân tử chứa ."
+          },
+          {
+            "text": "Nếu dùng 1 mol Al để khử và 1 mol CO để khử thì lượng Fe thu được là bằng nhau.",
+            "answer": false,
+            "explanation": "Dựa vào hệ số phương trình: 1 mol Al tạo ra 1 mol Fe. Trong khi đó 1 mol CO chỉ tạo ra mol Fe. Lượng thu được hoàn toàn khác nhau."
+          }
+        ],
+        "source": "Đề số 3, Phần II, Câu 1",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-tf-2",
+        "kind": "tf",
+        "number": 2,
+        "part": "II",
+        "prompt": "Magnesium tác dụng HCl: Mg + 2HCl → MgCl₂ + H₂.",
+        "statements": [
+          {
+            "text": "Trong phản ứng, magnesium bị oxi hoá từ 0 lên +2.",
+            "answer": true,
+            "explanation": "Nguyên tử magnesium nhường 2 electron, số oxi hóa tăng từ 0 lên +2."
+          },
+          {
+            "text": "Magnesium là chất khử, còn ion hydrogen là chất oxi hoá.",
+            "answer": true,
+            "explanation": "Magnesium nhường electron (chất khử), ion trong acid nhận electron (chất oxi hoá)."
+          },
+          {
+            "text": "Nếu dùng 0,10 mol magnesium dư acid thì thu được 0,10 mol khí hydrogen.",
+            "answer": true,
+            "explanation": "Theo tỉ lệ hệ số phương trình hóa học là 1 : 1, do đó 0,1 mol Mg sinh ra 0,1 mol ."
+          },
+          {
+            "text": "Khi phản ứng đang xảy ra không được đưa ngọn lửa lại gần miệng ống nghiệm vì khí tạo ra dễ cháy.",
+            "answer": true,
+            "explanation": "Khí hydrogen rất dễ bắt cháy, nếu lẫn với oxygen trong không khí và có mồi lửa có thể gây tiếng nổ mạnh."
+          }
+        ],
+        "source": "Đề số 3, Phần II, Câu 2",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-tf-3",
+        "kind": "tf",
+        "number": 3,
+        "part": "II",
+        "prompt": "Chuỗi chuyển hóa sulfur: S → SO₂ → SO₃ → H₂SO₄ → SO₂ → S → H₂S.",
+        "statements": [
+          {
+            "text": "Có 5 phản ứng oxi hóa – khử.",
+            "answer": false,
+            "explanation": "Chỉ có 4 phản ứng oxi hóa - khử gồm: (1), (2), (5), và (6). Phản ứng (3) là hóa hợp, phản ứng (4) là trao đổi tạo khí."
+          },
+          {
+            "text": "Có nhiều nhất 2 phản ứng trong đó nguyên tố sulfur bị oxi hóa.",
+            "answer": false,
+            "explanation": "Thực tế có 3 phản ứng nguyên tố sulfur bị oxi hóa (tăng số oxi hóa) bao gồm: (1) , (2) , và phản ứng (5) (trong đó sulfur trong đã bị oxi hóa từ -2 lên 0)."
+          },
+          {
+            "text": "Trong sơ đồ trên, sulfur thể hiện 5 số oxi hóa khác nhau.",
+            "answer": false,
+            "explanation": "Nguyên tố sulfur trong chuỗi này chỉ thể hiện 4 trạng thái số oxi hóa khác nhau gồm: 0, -2, +4, +6."
+          },
+          {
+            "text": "Cả sulfur (S) và sulfur dioxide (SO₂) vừa thể hiện tính khử, vừa thể hiện tính oxi hóa.",
+            "answer": true,
+            "explanation": "Đơn chất S vừa có tính oxi hóa (phản ứng 6), vừa có tính khử (phản ứng 1). Hợp chất vừa có tính oxi hóa (phản ứng 5), vừa có tính khử (phản ứng 2)."
+          }
+        ],
+        "source": "Đề số 3, Phần II, Câu 3",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-tf-4",
+        "kind": "tf",
+        "number": 4,
+        "part": "II",
+        "prompt": "Đom đóm phát quang nhờ phản ứng oxi hóa luciferin với O₂, có enzyme luciferase, Mg²⁺ và ATP tham gia.",
+        "statements": [
+          {
+            "text": "Trong phản ứng phát quang của đom đóm, Oxygen đóng vai trò là chất khử.",
+            "answer": false,
+            "explanation": "Khí oxygen nhận electron, làm giảm số oxi hóa nên nó phải là chất oxi hóa."
+          },
+          {
+            "text": "Ánh sáng phát ra là kết quả của sự chuyển hóa năng lượng hóa học (hóa năng) thành quang năng.",
+            "answer": true,
+            "explanation": "Hiện tượng này được gọi là hóa phát quang sinh học."
+          },
+          {
+            "text": "Số oxi hóa của O trong đơn chất O₂ là 0 và giảm xuống −2 trong sản phẩm chứa oxygen.",
+            "answer": true,
+            "explanation": "Đây là nguyên tắc thay đổi số oxi hóa cơ bản của oxygen trong các phản ứng oxi hóa sinh học."
+          },
+          {
+            "text": "Ion Mg²⁺ trong quá trình này bị thay đổi số oxi hóa từ +2 xuống 0.",
+            "answer": false,
+            "explanation": "Ion đóng vai trò chất trợ xúc tác sinh học (cofactor), hoàn toàn không tham gia trao đổi electron nên số oxi hóa được bảo toàn +2."
+          }
+        ],
+        "source": "Đề số 3, Phần II, Câu 4",
+        "weight": 1,
+        "graded": true,
+        "flag": ""
+      },
+      {
+        "id": "de3-short-1",
+        "kind": "short",
+        "number": 1,
+        "part": "III",
+        "prompt": "Số oxi hóa của nguyên tử nguyên tố sulfur trong phân tử Na₂S là bao nhiêu?",
+        "answer": "-2",
+        "explanation": "Trong Na₂S: 2×(+1)+x=0 ⇒ x=−2.",
+        "originalAnswer": "–2",
+        "source": "Đề số 3, Phần III, Câu 1",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de3-short-2",
+        "kind": "short",
+        "number": 2,
+        "part": "III",
+        "prompt": "Theo Nghị định 100/2019/NĐ-CP, người điều khiển phương tiện giao thông sẽ bị phạt ở khung cao nhất (Mức 3) nếu nồng độ cồn vượt quá 0,4 mg/L khí thở. Một tài xế vi phạm ở mức rất nặng với nồng độ cồn đo được là 0,46 mg/L. Nếu tài xế này thổi 1,0 L hơi thở vào thiết bị phân tích sử dụng dung dịch potassium permanganate trong môi trường sulfuric acid (tạo ra acetic acid, manganese(II) sulfate, potassium sulfate và nước), hãy tính khối lượng KMnO₄ (theo đơn vị mg) đã bị khử trong thiết bị. (Chỉ làm tròn kết quả ở bước tính toán cuối cùng đến hàng phần trăm).",
+        "answer": "1.26",
+        "explanation": "m(ethanol)=0,46 mg=0,00046 g; n=0,00046/46=10⁻⁵ mol. Trong môi trường acid, 5C₂H₅OH phản ứng với 4KMnO₄: nKMnO₄=0,8×10⁻⁵ mol. m=8×10⁻⁶×158=0,001264 g =1,264 mg ⇒1,26 mg. Dữ kiện dẫn luật trong đề được giữ từ nguồn, không xem là tư vấn pháp luật hiện hành.",
+        "originalAnswer": "1,26",
+        "source": "Đề số 3, Phần III, Câu 2",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.015
+      },
+      {
+        "id": "de3-short-3",
+        "kind": "short",
+        "number": 3,
+        "part": "III",
+        "prompt": "Cho 6,5 gam Zn tác dụng với dung dịch HCl loãng thu được V lít khí (đkc). Giá trị của V là bao nhiêu? (kết quả làm tròn đến hàng phần mười).",
+        "answer": "2.5",
+        "explanation": "Zn + 2HCl → ZnCl₂ + H₂. nZn=6,5/65=0,1 mol ⇒ nH₂=0,1 mol ⇒ V=0,1×24,79=2,479 L ≈2,5 L.",
+        "originalAnswer": "2,5",
+        "source": "Đề số 3, Phần III, Câu 3",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de3-short-4",
+        "kind": "short",
+        "number": 4,
+        "part": "III",
+        "prompt": "Có bao nhiêu hợp chất có nguyên tử nguyên tố nitrogen có số oxi hóa âm trong dãy các chất sau: NH₃, NO, NO₂, N₂, HNO₃?",
+        "answer": "1",
+        "explanation": "HIỆU ĐÍNH NGUỒN: Tài liệu ghi 3 và N trong NH₃ bằng −2, nhưng đúng là NH₃:−3; NO:+2; NO₂:+4; N₂:0; HNO₃:+5. Chỉ có NH₃ có số oxi hóa âm ⇒1.",
+        "originalAnswer": "3",
+        "source": "Đề số 3, Phần III, Câu 4",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "Đáp án gốc ghi 3; đã hiệu đính thành 1 theo số oxi hóa.",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de3-short-5",
+        "kind": "short",
+        "number": 5,
+        "part": "III",
+        "prompt": "Trong phản ứng 2FeCl₂ + Cl₂ → 2FeCl₃, một phân tử Cl₂ trao đổi bao nhiêu electron?",
+        "answer": "2",
+        "explanation": "Cl₂ + 2e → 2Cl⁻. Một phân tử Cl₂ nhận 2 electron; tương ứng 2Fe²⁺ mỗi ion nhường 1e.",
+        "originalAnswer": "2. Mỗi Fe²⁺ nhường 1e, có 2 ion Fe²⁺ → tổng 2e",
+        "source": "Đề số 3, Phần III, Câu 5",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      },
+      {
+        "id": "de3-short-6",
+        "kind": "short",
+        "number": 6,
+        "part": "III",
+        "prompt": "Đốt cháy hoàn toàn 3,0 tấn quặng pyrite chứa 80% khối lượng FeS₂, phần còn lại trơ, để tạo SO₂. Biết O₂ chiếm 21% thể tích không khí, các khí đo ở điều kiện chuẩn 24,79 L/mol. Thể tích không khí tối thiểu là bao nhiêu triệu lít (làm tròn 0,1)?",
+        "answer": "6.5",
+        "explanation": "mFeS₂=3,0×80%=2,4 tấn=2,4×10⁶ g ⇒ nFeS₂=20000 mol. 4FeS₂+11O₂→2Fe₂O₃+8SO₂, nO₂=55000 mol. V(O₂)=55000×24,79=1.363.450 L. V(không khí)=1.363.450/0,21≈6,49 triệu L ⇒6,5 triệu L.",
+        "originalAnswer": "6,5",
+        "source": "Đề số 3, Phần III, Câu 6",
+        "weight": 0.25,
+        "graded": true,
+        "flag": "",
+        "tolerance": 0.005
+      }
+    ]
+  }
+]
